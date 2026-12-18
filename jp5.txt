@@ -1,0 +1,487 @@
+#EXTM3U url-tvg="https://linxei.biz.id/epg/kai-epg.xml" tvg-shift=0 m3uautoload=1
+
+#EXTINF:-1 tvg-id="stream-08863284-c2b4-4d5b-9888-0a5832eaa302" tvg-name="NHK BSP4K JP" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/6e/NHK_BSP4K_2023logo.svg" group-title="🌈 4K UHD",NHK BSP4K JP
+http://caonima.898757.xyz/l/bYSJcmGe9l28IU78seUNLzFnp7kOxkGX_oT8Nqhktf5PpEVHV6u37SmRLgnlRfMc/index.m3u8
+
+#EXTINF:-1 tvg-id="stream-d3d836ef-81ad-4824-b067-2262fc39f2b4" tvg-name="NHK BS8K JP" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/c0/NHK_BS8K_%282020%29.svg" group-title="🌈 4K UHD",NHK BS8K JP
+http://caonima.898757.xyz/l/0aGm2KGHPS8o7gxXIWhK_Cpq5a17SKE6kBo2moegIn1SJ3Z4rFVixfR79dbimKnc/index.m3u8
+
+#EXTINF:-1 tvg-id="stream-bfe395aa-dd0e-4b14-ac49-40f0b6354924" tvg-name="TOKYO MX1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Tokyo_metropolitan_television_logo_%28rainbow%29.svg/2560px-Tokyo_metropolitan_television_logo_%28rainbow%29.svg.png" group-title="🇯🇵 日本频道",TOKYO MX1
+http://caonima.898757.xyz/l/KRyovD2UZzLzCh3FhyH-N9Y2GotMoNAZVXmDjS48Ja4P9YdRsWYYtrGlTKkKI_Dg/play
+
+#EXTINF:-1 tvg-id="stream-0ab54617-cc80-4abe-aa9e-e8acb7024b8b" tvg-name="NHK G" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_g.png" group-title="🇯🇵 日本频道",NHK G
+http://caonima.898757.xyz/l/86OEheOX1sjBt_nUI01K994fxYuYWmrE60IvUnQ7NACoeIjq_zz_1pRoOaZU__Xh/index.m3u8
+
+#EXTINF:-1 tvg-id="stream-5f7e1c51-05ec-4d3d-9ad7-a1e3a30dbde8" tvg-name="NHK G Osaka" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6f/NHK%E7%B7%8F%E5%90%88%E3%83%AD%E3%82%B42020-.png" group-title="🇯🇵 日本频道",NHK G Osaka
+http://caonima.898757.xyz/l/zNKeJZQDNA-HMaNeViUq6qG024Jo1LVlwx2oFzsHodLIdXkjipWZWIq0Wu1btOg1/play
+
+#EXTINF:-1 tvg-id="stream-46877183-33fb-4bd5-8eaa-f92a22b8689c" tvg-name="MBS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Mainichi_Broadcasting_System_logo.svg/1920px-Mainichi_Broadcasting_System_logo.svg.png" group-title="🇯🇵 日本频道",MBS
+http://caonima.898757.xyz/l/RVWHFjF_5W4yE0VLbgzkb8eZXe3VAvtBxwmltnfOCeegPacdUdvAqi2eBYlRoLKj/play
+
+#EXTINF:-1 tvg-id="stream-072628a8-0fcd-4529-9b33-41d15d47d810" tvg-name="ABC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Asahi_Broadcasting_Corporation_Logo.svg/261px-Asahi_Broadcasting_Corporation_Logo.svg.png" group-title="🇯🇵 日本频道",ABC
+http://caonima.898757.xyz/l/lUMiYvc8jzDlFcosnQIXIzwHrJip5T41cD3dGOhV5Nv4AFqcY4vz_HeklUYeiq7M/play
+
+#EXTINF:-1 tvg-id="stream-9d12e5f9-395c-4688-9c27-0d6e7c445862" tvg-name="Kansai TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Ktv_logo.svg/200px-Ktv_logo.svg.png" group-title="🇯🇵 日本频道",Kansai TV
+http://caonima.898757.xyz/l/C9FZDQbkE4-MYyXSRJFy2XPuWh7cVlSaqkob1Zpjri9qSSlA9qAxcrT5rvNlTKfu/play
+
+#EXTINF:-1 tvg-id="stream-dc8dc8ec-cca4-458a-b7b1-e998cdc290e2" tvg-name="ytv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Yomiuri_Telecasting_Corporation_Logo.svg/150px-Yomiuri_Telecasting_Corporation_Logo.svg.png" group-title="🇯🇵 日本频道",ytv
+http://caonima.898757.xyz/l/RVYYj2Yug-tHmDvMzWFtIYhAYYNslQOO9BVN9anxmDOkTX7SV7dIQfbfvgT4VmsI/play
+
+#EXTINF:-1 tvg-id="stream-f99954c9-58cb-43c7-81e1-b5295c8eaddd" tvg-name="TV Osaka" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Tv_osaka_logo.svg/178px-Tv_osaka_logo.svg.png" group-title="🇯🇵 日本频道",TV Osaka
+http://caonima.898757.xyz/l/NmqHcb64H5NrDlBwgnR-ErSY7deffxsxSP7pyZUurdVaP81Q0R1xRiuJGkY4RfCQ/play
+
+#EXTINF:-1 tvg-id="stream-f3134c11-fd25-43a0-b3ab-b43eb2ab75c0" tvg-name="SUN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/SUN-TV_wordmark_2019.png/180px-SUN-TV_wordmark_2019.png" group-title="🇯🇵 日本频道",SUN
+http://caonima.898757.xyz/l/Q0dE50ViFjO-YNE2t50lsdBOYJaTXgRq7XKN-9nlaVziLtUQN2hl07xMFcs-rtJ3/play
+
+#EXTINF:-1 tvg-id="stream-2a447513-e3a8-4964-91a0-04de9680ae26" tvg-name="NHK BS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6c/NHK_BS.png" group-title="🇯🇵 日本频道",NHK BS
+http://caonima.898757.xyz/l/8Sx3l7rLr997JKpAHXh29CNlmOF3aN0b4Yn11uT6ofotUK6WcvhJm46LUffyunrn/play
+
+#EXTINF:-1 tvg-id="stream-e0f3b88a-6b7d-4181-b09a-14b88947a997" tvg-name="BS NTV" tvg-logo="https://www.lyngsat.com/logo/tv/bb/bs-nippon-tv-jp.png" group-title="🇯🇵 日本频道",BS NTV
+http://caonima.898757.xyz/l/7jN4K9UViPy_uCalUURUaYz0NJT79KvjTSCmdrvDPrkNhSMm6eU_6OzNnOhOkdOH/play
+
+#EXTINF:-1 tvg-id="stream-36353825-630e-4d13-be60-a7911a544704" tvg-name="BS Asahi" tvg-logo="https://www.bs-asahi.co.jp/wp-content/uploads/2021/06/oglogo.jpg" group-title="🇯🇵 日本频道",BS Asahi
+http://caonima.898757.xyz/l/o73zrYYCUmuAJg575Fci72dTdoIMyR0LEsWUG91HBuFOYwXuQeef6LVFrTmnnBWa/play
+
+#EXTINF:-1 tvg-id="stream-bd73581c-4999-487f-9223-6c11d6e9b1cb" tvg-name="BS TBS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/BS-TBS_2020.svg/1920px-BS-TBS_2020.svg.png" group-title="🇯🇵 日本频道",BS TBS
+http://caonima.898757.xyz/l/VCl6ke-mCtgCsqShF2m-isZm3vnl4yVld6cqRHMAIQPRBuQ9dmACkCYKRnDfl2Na/play
+
+#EXTINF:-1 tvg-id="stream-365f0936-628c-49c6-a223-8e393aefb50e" tvg-name="BS TV Tokyo" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/BS_TV_Tokyo_%28Japanese%29_2023.svg/1920px-BS_TV_Tokyo_%28Japanese%29_2023.svg.png" group-title="🇯🇵 日本频道",BS TV Tokyo
+http://caonima.898757.xyz/l/bt0U3pUB98z6lqnkNQ2TMlVLOtncsxf46i-njjnFku0FZxVOF6IubnRjkb6VN1hz/play
+
+#EXTINF:-1 tvg-id="stream-1f46ae6f-99a1-4181-9237-0ba6e39947ca" tvg-name="BS Fuji" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/7/74/BSFuji2008Symbol.svg/1280px-BSFuji2008Symbol.svg.png" group-title="🇯🇵 日本频道",BS Fuji
+http://caonima.898757.xyz/l/yKZZ-8yh9eBDhc4FQKqNSvPOjSgqX0bOaOnZcZsbrMrOf_2vWiSd21Lo8mtMV5cT/play
+
+#EXTINF:-1 tvg-id="stream-2c77c1e7-1aa9-439a-bc05-556dfa0c99ed" tvg-name="NHK BS4K" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/NHK_BSP4K_2023_logo.svg/1920px-NHK_BSP4K_2023_logo.svg.png" group-title="🇯🇵 日本频道",NHK BS4K
+http://caonima.898757.xyz/l/lL71EeZ4iz8OiXg0tjoeqt-Iv57DGNVq97s91u05MrJFH7sYMmsI714B2Q45UdL-/play
+
+#EXTINF:-1 tvg-id="stream-376b842e-5956-411e-8aed-6a31df689a20" tvg-name="WOWOW Prime" tvg-logo="https://www.lyngsat.com/logo/tv/ww/wowow_prime.png" group-title="🇯🇵 日本频道",WOWOW Prime
+http://caonima.898757.xyz/l/XRpwEyLxsBUgnYYL-ZhHJIc-OehIPVFDa7UurwJ_ZVs7qFcpAGF2k8QvScqDxP_n/play
+
+#EXTINF:-1 tvg-id="stream-16eb860c-5dc3-4fa6-b7db-6cc10f7c0a3f" tvg-name="WOWOW Cinema" tvg-logo="https://www.lyngsat.com/logo/tv/ww/wowow_cinema.png" group-title="🇯🇵 日本频道",WOWOW Cinema
+http://caonima.898757.xyz/l/cIwwJsDs69KZ9p_eQQIQzXonEKAJxXndb-ugH7hqwSRaSCBOhHAGx43Y61f-Hsjp/play
+
+#EXTINF:-1 tvg-id="stream-0e681493-49e1-4421-99c5-31ca31a038c1" tvg-name="WOWOW Live" tvg-logo="https://www.lyngsat.com/logo/tv/ww/wowow_live.png" group-title="🇯🇵 日本频道",WOWOW Live
+http://caonima.898757.xyz/l/A-ihgEAewBLksxCn2f8VPE_9UpQK10INRHFkwEjzwcMr77-2h3a5eWrBGxDyw1h0/play
+
+#EXTINF:-1 tvg-id="stream-1a915b6a-2add-4fcf-91e8-8db5213f141b" tvg-name="BS 10 Star Channel" tvg-logo="https://www.lyngsat.com/logo/tv/bb/bs-10-star-channel-jp.png" group-title="🇯🇵 日本频道",BS 10 Star Channel
+http://caonima.898757.xyz/l/FqYHRWN0g2GLu0fxCGodUqAMgGobrHsZ0wLi00N5PzwopNeEpKAVxKatB4MwknbA/play
+
+#EXTINF:-1 tvg-id="stream-f354655a-2c4d-497c-a7f7-05d186db32eb" tvg-name="JSport 1" tvg-logo="https://www.starcat.co.jp/ch/upload/channel/69/jsports1_logo.jpg" group-title="🇯🇵 日本频道",JSport 1
+http://caonima.898757.xyz/l/Wn09YGu3W8HdBkU7mtIj0_AwCCuRznLDvKPSG_4gX1NwjynBgxJ6wZycxdKZlr0g/play
+
+#EXTINF:-1 tvg-id="stream-8dd24055-4f87-46b1-975e-338ef890f6db" tvg-name="JSport 2" tvg-logo="https://www.starcat.co.jp/ch/upload/channel/70/jsports2_logo.jpg" group-title="🇯🇵 日本频道",JSport 2
+http://caonima.898757.xyz/l/ZWN5ZM4kGDTSJChnUBeVlE3hqW8PIC9PjUJURQZLuLXB3PFOWGtP4pCpRDf5Q4FM/play
+
+#EXTINF:-1 tvg-id="stream-7b525742-0e32-4d52-91c2-f75940cd491c" tvg-name="JSport 3" tvg-logo="https://www.starcat.co.jp/ch/upload/channel/71/jsports3_logo.jpg" group-title="🇯🇵 日本频道",JSport 3
+http://caonima.898757.xyz/l/A5O8UwX0wo092vPU82PasC5N6FIuEyN3Auk2VHFeJ6JjygfADI404ylrgheEhlTc/play
+
+#EXTINF:-1 tvg-id="stream-051bcab4-3749-47dd-a7f1-afcf89f9c079" tvg-name="JSport 4" tvg-logo="https://www.starcat.co.jp/ch/upload/channel/74/jsports4_logo.jpg" group-title="🇯🇵 日本频道",JSport 4
+http://caonima.898757.xyz/l/CGIPQ4J-OBv1PD_u5Br43QcYwyOFWTX3OkhVYLTrhgK23ScRISJIUC_EwuiuWPfj/play
+
+#EXTINF:-1 tvg-id="stream-73acfc2f-5f70-46f2-9dbd-69a80bf9fcf5" tvg-name="Green Channel" tvg-logo="https://www.lyngsat.com/logo/tv/gg/green-channel-jp.svg" group-title="🇯🇵 日本频道",Green Channel
+http://caonima.898757.xyz/l/E_4vuOrUdxCbesqKkwlGmoL8LNd9TN9m5Ewq6uQUYU0vXeoMmfW5pbx0Nmiy4OOX/play
+
+#EXTINF:-1 tvg-id="stream-a19a1612-fb68-40dd-a811-3e41434ec989" tvg-name="Animax" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Animax.svg/1920px-Animax.svg.png" group-title="🇯🇵 日本频道",Animax
+http://caonima.898757.xyz/l/f-Zn0nHBkj6JBjLpk7MxZsQFIksO9xF8o8uxWd9HZeio-l4w6Tbcg5osUG3pWmb9/play
+
+#EXTINF:-1 tvg-id="stream-0ffab0db-1100-4f8a-81b7-26c058b83411" tvg-name="Nihon Eiga Senmon" tvg-logo="https://www.lyngsat.com/logo/tv/nn/nihon_eiga_senmon.png" group-title="🇯🇵 日本频道",Nihon Eiga Senmon
+http://caonima.898757.xyz/l/D0Pl8Nec--H091MEHD8kmWDtIHQPq06kRSkUgqkZW3CKiC1Ea7GKdpHZYVEIE2yc/play
+
+#EXTINF:-1 tvg-id="stream-7beed61f-1a09-42a9-a2cf-3931fc8f3c5a" tvg-name="Sky A" tvg-logo="https://www.lyngsat.com/logo/tv/ss/sky-a-jp.svg" group-title="🇯🇵 日本频道",Sky A
+http://caonima.898757.xyz/l/js5tUEqouLE9BpTFC7dmrtAumv9nfRRwMZBx4mAqiOAFspjPDIbYQiArHJTg9VZk/play
+
+#EXTINF:-1 tvg-id="stream-ede9e88f-cce1-417b-a3ff-de273ce83258" tvg-name="Fishing Vision" tvg-logo="https://www.lyngsat.com/logo/tv/tt/tsuri_vision.png" group-title="🇯🇵 日本频道",Fishing Vision
+http://caonima.898757.xyz/l/CyoXiRZ5hwVrAZcV4lW4yLvYWJEQVslnZVQ7ZhBRz9xnNhjVrYaFBSZTWCR5I7IE/play
+
+#EXTINF:-1 tvg-id="stream-023efbad-3d66-4152-ba08-a7400a05736f" tvg-name="Disney Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/2019_Disney_Channel_logo.svg/250px-2019_Disney_Channel_logo.svg.png" group-title="🇯🇵 日本频道",Disney Channel
+http://caonima.898757.xyz/l/Z9cCBbkwh3wUpWpahc05XABSR_KyqwNUMbX3zhBU_78h0evyThWOf5zlDixYsw0Z/play
+
+#EXTINF:-1 tvg-id="stream-d4e32ec3-e48f-4dbc-b2ff-72ab67aa58c0" tvg-name="JCOM BS" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/90/JCOM_BS_2.png/revision/latest/scale-to-width-down/1000?cb=20250825145119" group-title="🇯🇵 日本频道",JCOM BS
+http://caonima.898757.xyz/l/qhAv7RSTe1yBz3g1vf4LRc7e18wfMuTNQ_Q61ueQ3aDypRA1VfiXieEnfdUP6Hel/play
+
+#EXTINF:-1 tvg-id="stream-951a7501-1416-465d-b506-7e6ed0ee9831" tvg-name="Jidaigeki Senmon" tvg-logo="https://www.lyngsat.com/logo/tv/jj/jidaigeki.png" group-title="🇯🇵 日本频道",Jidaigeki Senmon
+http://caonima.898757.xyz/l/IxoGPQKce2gAQBnyXCKgjZ21hXjtIlrrv3BBflKCdyFCr5vKonsNDH0siaQcX042/play
+
+#EXTINF:-1 tvg-id="stream-bfb7a48b-7ba0-4f13-a8be-8fb3e6412675" tvg-name="Toei Channel" tvg-logo="https://www.lyngsat-logo.com/logo/tv/tt/toei_channel.png" group-title="🇯🇵 日本频道",Toei Channel
+http://caonima.898757.xyz/l/QZZquyb1K8pkmPjyfHROSOJ878eE54pnCg4A4uJ8avnXvKeTVNWWees4eBLDbd1e/play
+
+#EXTINF:-1 tvg-id="stream-27a2ec4f-6248-4cd8-8760-ce854468e92f" tvg-name="Eisei Gekijo" tvg-logo="https://www.lyngsat-logo.com/logo/tv/ee/eisei_gekijo.png" group-title="🇯🇵 日本频道",Eisei Gekijo
+http://caonima.898757.xyz/l/HM2eTWJ-gilNqlzjIyVA78rt-Pb49Oa7fY7_CgzHcMuAG2QytiAwn1kE6h3q-c8q/play
+
+#EXTINF:-1 tvg-id="stream-195718ce-6728-4599-aa0c-de56fb9ebed9" tvg-name="Family Gekijyo" tvg-logo="https://www.lyngsat-logo.com/logo/tv/ff/family_gekijyo_jp.png" group-title="🇯🇵 日本频道",Family Gekijyo
+http://caonima.898757.xyz/l/hSHhujV6tZSUY6Um3_hmh-uqMK6nkKDBUG7hcHtxeYNrzj1xBYjPDYCPpnNLWL3G/play
+
+#EXTINF:-1 tvg-id="stream-1c62fa27-d646-4240-b413-980a9ca275aa" tvg-name="Movie Plus" tvg-logo="https://www.lyngsat-logo.com/logo/tv/mm/movie_plus_jp.png" group-title="🇯🇵 日本频道",Movie Plus
+http://caonima.898757.xyz/l/LiItS4TVuHKU7UZLWHklvFro6yQDLGcv5_3C4sMboelYld2LX1bonhUX9WZ7soPd/play
+
+#EXTINF:-1 tvg-id="stream-ef1f60b6-47fb-4abe-8b09-aed6d5afd0ae" tvg-name="Home Drama Channel" tvg-logo="https://www.lyngsat.com/logo/tv/hh/home-drama-channelpng-jp.png" group-title="🇯🇵 日本频道",Home Drama Channel
+http://caonima.898757.xyz/l/Yk9epBGGqzXDyKdWzTJa7WxIWiwDzW_G6o3sXaaN8CKb2EHPQoRuw87dRvHEvaK8/play
+
+#EXTINF:-1 tvg-id="stream-aa0c620b-d511-483c-b2f8-f4759c764977" tvg-name="Tabi Channel" tvg-logo="https://www.lyngsat.com/logo/tv/tt/tabi_channel.png" group-title="🇯🇵 日本频道",Tabi Channel
+http://caonima.898757.xyz/l/YQ2LFyzMBwjvjNwQN-h3EZpedxP_gpXJ8pQ5iqguRXG2LV9BR68dCbPSgvWEW0Z8/play
+
+#EXTINF:-1 tvg-id="stream-6e021d57-854e-4320-a121-897151bfc15b" tvg-name="Fuji TV Next" tvg-logo="https://www.lyngsat.com/logo/tv/ff/fuji_tv_next.png" group-title="🇯🇵 日本频道",Fuji TV Next
+http://caonima.898757.xyz/l/YL6DmjWltYu7rxYnFe4PFoJZ_ky_uHGuGKJ32trZT1bXJvCzvf2Rt4IuWDAooMHx/play
+
+#EXTINF:-1 tvg-id="stream-0519626b-8dd3-4db7-8a7d-5a6a78c6f0b9" tvg-name="Sky A" tvg-logo="https://www.lyngsat-logo.com/logo/tv/ss/sky-a-jp.png" group-title="🇯🇵 日本频道",Sky A
+http://caonima.898757.xyz/l/6MK1yULv1znm3sKM05rEvrET77_ZZkEpiVY3VqDMUUJD5KRV9moLxAcmZoYDRIdG/play
+
+#EXTINF:-1 tvg-id="stream-a71e8d0d-084f-45f8-9be9-aa5d65ac59c7" tvg-name="GAORA SPORTS" tvg-logo="https://www.lyngsat-logo.com/logo/tv/gg/gaora-sportspng-jp.png" group-title="🇯🇵 日本频道",GAORA SPORTS
+http://caonima.898757.xyz/l/bS9lSnOHMZMhkvg_1bqf_l6jc0UBPVTP8DlOwfPC0hUWEceDloVXRpgWnSnCJ5vd/play
+
+#EXTINF:-1 tvg-id="stream-c0e05d51-1661-4d6f-9f62-e71ed00224c1" tvg-name="Golf Network" tvg-logo="https://www.lyngsat.com/logo/tv/gg/golf-network-jp.png" group-title="🇯🇵 日本频道",Golf Network
+http://caonima.898757.xyz/l/vCsThWBeFhMljCx0v5Eei-xK26vdAvfHzDIYd5G2o0wF0rrLzZSgxZ5soMg0razN/play
+
+#EXTINF:-1 tvg-id="stream-a3d048ed-bab5-4429-abe4-12974da49a58" tvg-name="Nittele G+" tvg-logo="https://www.lyngsat-logo.com/logo/tv/nn/ntv-g-plus-jp.png" group-title="🇯🇵 日本频道",Nittele G+
+http://caonima.898757.xyz/l/a5zpt-thBHUk9qg6SZtCMe3qg5qHw5Nwowjr7fPcZM3wE786IINGzC-Ot6802MFm/play
+
+#EXTINF:-1 tvg-id="stream-849c623c-7a55-4a1b-9fe7-1f59f149da2a" tvg-name="Mondo TV" tvg-logo="https://www.lyngsat.com/logo/tv/mm/mondo_tv_jp.png" group-title="🇯🇵 日本频道",Mondo TV
+http://caonima.898757.xyz/l/aeyrhO7BYYFQeSUt5t2WzlCoc44PAs4LVscQYGmB51xzfvtMvrynEdGTH8cdXk2m/play
+
+#EXTINF:-1 tvg-id="stream-5f159d1d-378b-4970-ad6e-1667a141b7c5" tvg-name="Channel Ginga" tvg-logo="https://www.lyngsat.com/logo/tv/cc/channel_ginga.png" group-title="🇯🇵 日本频道",Channel Ginga
+http://caonima.898757.xyz/l/pFEHemUE1xOLPIbUxLaCyDN9v61GO8M7LGp1Wp2dFx1wL4TfyqrhjrlYlGL9pha0/play
+
+#EXTINF:-1 tvg-id="stream-097cb816-786a-44ca-82bb-0701bba586a9" tvg-name="Space Shower TV" tvg-logo="https://www.lyngsat.com/logo/tv/ss/space_shower_tv.png" group-title="🇯🇵 日本频道",Space Shower TV
+http://caonima.898757.xyz/l/aDLwKvpzX-_aAOenMPW0m1K4UHKVgNVjOLtdO4fJ7Kb3G0RD9kAxbjmKEsU5fYIB/play
+
+#EXTINF:-1 tvg-id="stream-1fc1738f-cf01-446f-9287-41cf4e9f4e3a" tvg-name="Music Japan TV" tvg-logo="https://www.lyngsat.com/logo/tv/mm/music_japan_tv.png" group-title="🇯🇵 日本频道",Music Japan TV
+http://caonima.898757.xyz/l/c_dISAB7tqp3pheypYzk9GKCfjCDVPjTXGRylUtRVwFZDowUwT9aAS27jlwm34p-/play
+
+#EXTINF:-1 tvg-id="stream-7ee6c1dd-7ec6-41a9-b807-2c83e72c370c" tvg-name="Kayo Pops" tvg-logo="https://www.lyngsat.com/logo/tv/kk/kayo-pops-jp.png" group-title="🇯🇵 日本频道",Kayo Pops
+http://caonima.898757.xyz/l/CvX1dPYz8PImd6ZCQp8l8YsD2Q86LdBduENhR2hkbmNKG3m3f7rVHHVpEipsFYQR/play
+
+#EXTINF:-1 tvg-id="stream-a28958ce-d699-4619-bfb0-3f45909a2093" tvg-name="MTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/240px-MTV_2021_%28brand_version%29.svg.png" group-title="🇯🇵 日本频道",MTV
+http://caonima.898757.xyz/l/2kYlTl6P6rqAdAaD1xDgWb6SCwfSGcOiuwoQprLmleyaQKanhn_PFx5Lk2tCIvmt/play
+
+#EXTINF:-1 tvg-id="stream-63d9aff6-b971-43e5-aa33-e72ac0651d5f" tvg-name="LaLa TV" tvg-logo="https://www.lyngsat.com/logo/tv/ll/lala_tv.png" group-title="🇯🇵 日本频道",LaLa TV
+http://caonima.898757.xyz/l/H7pJfBXYOfeeynS_Aeb1knxhti4mBBSaSn-omGCyZLM4Q-RUYzb7t1qHV1ItxaAs/play
+
+#EXTINF:-1 tvg-id="stream-63d3ed36-4067-49d8-a422-724a288522a3" tvg-name="Takarazuka Sky Stage" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-154-400x400.png" group-title="🇯🇵 日本频道",Takarazuka Sky Stage
+http://caonima.898757.xyz/l/r6x8Fen2FDXKS3EdsZceJp0v9OcNZ95IJY2PbX28nIvZpnfEIYGsHUKwiYO_TD8b/play
+
+#EXTINF:-1 tvg-id="stream-b8197b40-87ab-40d7-be65-982689076e4c" tvg-name="Kids Staton TV" tvg-logo="https://www.lyngsat-logo.com/logo/tv/kk/kidsstation.png" group-title="🇯🇵 日本频道",Kids Staton TV
+http://caonima.898757.xyz/l/Ol0ZhjXYnZqux_gkjBqQ60UeC2_j7FKg7G1-bw9G7epIwqnx15TYvP_J-Fx9vbGL/play
+
+#EXTINF:-1 tvg-id="stream-16cf8b91-e3e0-436e-a5a5-887328019b6e" tvg-name="Cartoon Network" tvg-logo="https://www.lyngsat-logo.com/logo/tv/cc/cartoon-network-us.svg" group-title="🇯🇵 日本频道",Cartoon Network
+http://caonima.898757.xyz/l/AyNZtUAzxk-jxgP9jUkXEC2fT3u-k3u3myIZ6B9Neg_p_FgTyIt5W6seeheyx7Ew/play
+
+#EXTINF:-1 tvg-id="stream-833e98e4-0e36-4793-ad52-971151ede36b" tvg-name="National Geographic Japan" tvg-logo="https://www.lyngsat.com/logo/tv/nn/national-geographic-us.svg" group-title="🇯🇵 日本频道",National Geographic Japan
+http://caonima.898757.xyz/l/raFDbYQMjsB7ZGGXEMdWSgG0lysHPNczpFAfATaxG0cuyLy__kCtA4-d2RgSFmMV/play
+
+#EXTINF:-1 tvg-id="stream-82193613-ff8d-44eb-92ae-db1adfab311e" tvg-name="Disney Junior" tvg-logo="https://www.lyngsat-logo.com/logo/tv/dd/disney_junior_us.png" group-title="🇯🇵 日本频道",Disney Junior
+http://caonima.898757.xyz/l/W15YhbHoCVpa6PdK7ez20qKCGE-9pPWax9KnFpXpqTR1y02LQzJVJGKPWVOEiM5r/play
+
+#EXTINF:-1 tvg-id="stream-99851883-da6f-486b-8540-28607022506c" tvg-name="Discovery Channel" tvg-logo="https://www.lyngsat-logo.com/logo/tv/dd/discovery-channel-east-us.png" group-title="🇯🇵 日本频道",Discovery Channel
+http://caonima.898757.xyz/l/fJAqeXeeOP5qf5YuZ4BTbR5N7SsjqynMhXdYYdyWXrblXIUlD5w8W7DNj2n0jgd0/play
+
+#EXTINF:-1 tvg-id="stream-bec91203-6345-48d1-ae5f-c229075b7edc" tvg-name="Animal Planet" tvg-logo="https://www.lyngsat.com/logo/tv/aa/animal-planet-us.svg" group-title="🇯🇵 日本频道",Animal Planet
+http://caonima.898757.xyz/l/YPup-qQbeah6VA7v-IscLF6xpSWV4L4wTB01MVwV0qeARx_srM713u3zHHoav-1e/play
+
+#EXTINF:-1 tvg-id="stream-be494768-d0a2-48c5-95ba-1b96864c2763" tvg-name="History" tvg-logo="https://www.lyngsat.com/logo/tv/hh/history-us.svg" group-title="🇯🇵 日本频道",History
+http://caonima.898757.xyz/l/XhFqY4MK7v4LDkojv1qVcRnFUNLPpMIwFPLnP7hbNSWhY7xTDde7uYEdQYvB_Q_F/play
+
+#EXTINF:-1 tvg-id="stream-c8f7f542-28b5-4db0-b306-8fbd162b1db3" tvg-name="CNNj" tvg-logo="https://www.lyngsat.com/logo/tv/cc/cnn-j-us.svg" group-title="🇯🇵 日本频道",CNNj
+http://caonima.898757.xyz/l/WJYKEq9uJqifog0JZvNthHgJldK8QSs9f3Hku3gEt0tNh3YysluvmHo1JGwd8rsX/play
+
+#EXTINF:-1 tvg-id="stream-f97f6f4e-22c9-49f0-b297-fa1b737cc6b2" tvg-name="BBC News" tvg-logo="https://en.wikipedia.org/wiki/File:BBC_Japan_Box_Ident.svg" group-title="🇯🇵 日本频道",BBC News
+http://caonima.898757.xyz/l/2ZxZtBPr0zvQgvg1l98e36lXUsYVQDhyKknSRWg1ye4DD276TcwIW2-sQsakVcOQ/play
+
+#EXTINF:-1 tvg-id="stream-5e17a73b-c192-47b6-b717-2e0dd9bc71d4" tvg-name="TBS News" tvg-logo="https://www.lyngsat.com/logo/tv/tt/tbs-news-jp.png" group-title="🇯🇵 日本频道",TBS News
+http://caonima.898757.xyz/l/ddOwFiHIkR78IJjysH-MtsQd-aHeXGLTeTq97-Wqb_j0bNmkcgiA-C47GOrplNVA/play
+
+#EXTINF:-1 tvg-id="stream-c46d244f-deac-4688-96a6-fddd01558261" tvg-name="NHK G HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6f/NHK%E7%B7%8F%E5%90%88%E3%83%AD%E3%82%B42020-.png" group-title="🇯🇵 日本频道",NHK G HD
+http://caonima.898757.xyz/l/P-LvHaLNSuSI-HJAG8Qy5H4u8JiupXL32VJKVEKE3-HiPsdzKklA6f4XfAYfd_Su/play
+
+#EXTINF:-1 tvg-id="stream-14a821e8-0fbf-4a7f-9169-474434cb3143" tvg-name="NHK E HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/aa/NHKE%E3%83%86%E3%83%AC%E3%83%AD%E3%82%B42020-.png" group-title="🇯🇵 日本频道",NHK E HD
+http://caonima.898757.xyz/l/JxYgkAFIy8ucqxmEegTic5Dx9VgEj5rAu0n3r6xt0ZOZk7nmhOQ5TwOq_2H4-aHQ/play
+
+#EXTINF:-1 tvg-id="stream-7e75e094-cc8d-4e24-8269-1ae0c6b1c828" tvg-name="NTV HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Nippon_TV_logo_2014.svg/2560px-Nippon_TV_logo_2014.svg.png" group-title="🇯🇵 日本频道",NTV HD
+http://caonima.898757.xyz/l/92hh5u3MrWvs7xn5iVjwf3r2WLIzRhytp2cjgoxdBpWaFMhkbJkk4rOVr86rAtIc/play
+
+#EXTINF:-1 tvg-id="stream-ebd641ff-344f-40ae-981a-c70d23f948c0" tvg-name="TBS HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Tokyo_Broadcasting_System_logo_2020.svg/2560px-Tokyo_Broadcasting_System_logo_2020.svg.png" group-title="🇯🇵 日本频道",TBS HD
+http://caonima.898757.xyz/l/p_rW7tc9M8r-Ukjq7qBpKB-iqqc7M98SWWMKvWvXNDAFYSBAnDDnSnF6k8Iw_8-8/play
+
+#EXTINF:-1 tvg-id="stream-21867040-a977-4879-807c-6d4d0d79c362" tvg-name="Fuji TV HD" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/6/65/Fuji_TV_Logo.svg/1049px-Fuji_TV_Logo.svg.png" group-title="🇯🇵 日本频道",Fuji TV HD
+http://caonima.898757.xyz/l/sF6a9KV8Vx-C4kprDbza2ojePU1ZggamTIfe1Cn6kitXoJG17m5p1t0hMXGPPSDx/play
+
+#EXTINF:-1 tvg-id="stream-eb29750b-b8de-499b-b44c-d23872f2ee39" tvg-name="TV Asahi HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/TV_Asahi_Logo.svg/3840px-TV_Asahi_Logo.svg.png" group-title="🇯🇵 日本频道",TV Asahi HD
+http://caonima.898757.xyz/l/3nXuuC6Z88s0E8otiI5IDOmfSYsf5OQlo_IZSok0SbEItqUSjn4cb1gMBTJaLHXs/play
+
+#EXTINF:-1 tvg-id="stream-a0879429-d7cf-4c7e-8522-5ce66783e9b6" tvg-name="TV Tokyo HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/TV_Tokyo_logo_2023.svg/2560px-TV_Tokyo_logo_2023.svg.png" group-title="🇯🇵 日本频道",TV Tokyo HD
+http://caonima.898757.xyz/l/ULoFrQ_Tyfo_NA4M2zjMz_a_GgytFoPLq2cU5yqkFcmOt8nXCVhVbyLJfmIxFNVN/play
+
+#EXTINF:-1 tvg-id="stream-0be505d3-63df-4397-b8e4-d7598066b941" tvg-name="TOKYO MX1 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Tokyo_metropolitan_television_logo_%28rainbow%29.svg/2560px-Tokyo_metropolitan_television_logo_%28rainbow%29.svg.png" group-title="🇯🇵 日本频道",TOKYO MX1 HD
+http://caonima.898757.xyz/l/_ErGcRnwcTypO0A9dp1nTviVyYdOJYnlgBCSU0H89LcIFEFMjBV2KUhCFsNRf6dU/play
+
+#EXTINF:-1 tvg-id="stream-68f52aea-1b6d-40e8-a033-67bf8e8e719c" tvg-name="NHK G" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6f/NHK%E7%B7%8F%E5%90%88%E3%83%AD%E3%82%B42020-.png" group-title="🇯🇵 日本频道",NHK G
+http://caonima.898757.xyz/l/6bimCyn5AcwNfRTjvTUtz1y-4kFLNZD7carpFnKHN7tZLcBtmc7jQHweNnraJfU_/play
+
+#EXTINF:-1 tvg-id="stream-6d66a831-24e2-4157-ad4d-f60c9d314a3c" tvg-name="NHK E" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/aa/NHKE%E3%83%86%E3%83%AC%E3%83%AD%E3%82%B42020-.png" group-title="🇯🇵 日本频道",NHK E
+http://caonima.898757.xyz/l/_F5LhHi3BSq07gq1DxI4ot2GFuLkeGT0wnGuOaVXqy0kvEzZ_tCRr5WKgNmVLewA/play
+
+#EXTINF:-1 tvg-id="stream-f87d082a-321b-4eae-8141-64d281207183" tvg-name="NTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Nippon_TV_logo_2014.svg/2560px-Nippon_TV_logo_2014.svg.png" group-title="🇯🇵 日本频道",NTV
+http://caonima.898757.xyz/l/B_8aYMnATKpj5rf6KGZQWYgYxQtc0JenQwtqtN2t8705XdbA7_jcNCdqtNackjR2/play
+
+#EXTINF:-1 tvg-id="stream-4bce0152-eba8-4d65-8c66-f46cdd0b8d98" tvg-name="TBS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Tokyo_Broadcasting_System_logo_2020.svg/2560px-Tokyo_Broadcasting_System_logo_2020.svg.png" group-title="🇯🇵 日本频道",TBS
+http://caonima.898757.xyz/l/1IKX8xI0PE_KR1tQtBcJCj2bT2I6Wp-mrMWM7CZoCVRXyYFzl8CCkut2LR00Ktr5/play
+
+#EXTINF:-1 tvg-id="stream-11554d21-130b-460b-b78a-48ea30823d2c" tvg-name="Fuji TV" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/6/65/Fuji_TV_Logo.svg/1049px-Fuji_TV_Logo.svg.png" group-title="🇯🇵 日本频道",Fuji TV
+http://caonima.898757.xyz/l/6_3RLHYsw_VWL2X2yZjzq8MomyMgKu2Gr9xtKOovyZaNgcHI1DvuQVnlwd3vPFk5/play
+
+#EXTINF:-1 tvg-id="stream-3f294ed5-a2e1-434c-8f7d-bb1f89ec18e3" tvg-name="TV Asahi" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/TV_Asahi_Logo.svg/3840px-TV_Asahi_Logo.svg.png" group-title="🇯🇵 日本频道",TV Asahi
+http://caonima.898757.xyz/l/tO2_49AUTRVSFTj0HBQ7emYagonxP0D52uftPt3jyq7ABwU2CBN9GylikNPD0w-_/play
+
+#EXTINF:-1 tvg-id="stream-c34e555d-d1a7-4caa-bf96-bbae7bd742b3" tvg-name="TV Tokyo" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/TV_Tokyo_logo_2023.svg/2560px-TV_Tokyo_logo_2023.svg.png" group-title="🇯🇵 日本频道",TV Tokyo
+http://caonima.898757.xyz/l/0soPzGRV5wBUwhg7dh1_L_sTI-cuVMcHYrS9gvaI4Xl9r0p94nc7WaXvELYz3nW2/play
+
+#EXTINF:-1 tvg-id="stream-d8e5e4ec-3731-4f92-a74b-258fd4536397" tvg-name="CGNTV Japan (1080p)" tvg-logo="https://i.imgur.com/5LNZeVq.png" group-title="🇯🇵 日本频道",CGNTV Japan (1080p)
+http://caonima.898757.xyz/l/0LoEaZ9BtqY9xFOfc4BJHoHuft-F2emenYCRK1YnPwGasWt1ZBdkPpATERyhU23O/play
+
+#EXTINF:-1 tvg-id="stream-87c55001-4abe-4c87-bf44-a87b33b61e42" tvg-name="GSTV (720p)" tvg-logo="https://i.imgur.com/ECnVG5I.png" group-title="🇯🇵 日本频道",GSTV (720p)
+http://caonima.898757.xyz/l/Ef7fiHMXo7J9oEhWLFed9ZusZ2d9TUj6u-6szEePYZepogrU5qGq7t0f9-_kHCCP/play
+
+#EXTINF:-1 tvg-id="stream-cc920fc8-5f65-43c3-bccc-f8897cac3032" tvg-name="MNB World (1080p)" tvg-logo="https://www.mongolsat.mn/assets/img/channel/22.png" group-title="🇯🇵 日本频道",MNB World (1080p)
+http://caonima.898757.xyz/l/phH6PKSMJtITMTGsaeVv3bAw63MrJ--53I3CgKdvKjKfSvfijcuc3rVfvP6G9Dfo/play
+
+#EXTINF:-1 tvg-id="stream-c274af7d-f9a7-42bb-8459-0670ee34635d" tvg-name="NHK General TV (720p)" tvg-logo="https://i.imgur.com/fAZ2BEZ.png" group-title="🇯🇵 日本频道",NHK General TV (720p)
+http://caonima.898757.xyz/l/kjDf5vn18eJoakIt8ZdEoZ7ynzFjp4spfdBwNzuojv5T5E1XQ0Nh8Du0YaeDqE63/play
+
+#EXTINF:-1 tvg-id="stream-98505039-0940-461b-98d5-267966396b40" tvg-name="Nippon TV (576p)" tvg-logo="https://i.imgur.com/IxD8V5X.png" group-title="🇯🇵 日本频道",Nippon TV (576p)
+http://caonima.898757.xyz/l/YzcbKgVRRq_gtuso12eqfGrnqQRqSjntuwyAnJ9In4lAgqiI39NyJ0hpDau26Fup/play
+
+#EXTINF:-1 tvg-id="stream-7211664a-d3e4-4639-8de6-cd9dd07a3bed" tvg-name="QVC (Japan) (1080p)" tvg-logo="https://i.imgur.com/6TWUVrh.png" group-title="🇯🇵 日本频道",QVC (Japan) (1080p)
+http://caonima.898757.xyz/l/oxuQ4PFp9I4bLdKy0AReCJpi8tcgrg-ZxBKDgadjvHel9YS2hNpM5LPgVvI4rlNX/play
+
+#EXTINF:-1 tvg-id="stream-3851a9ca-1311-422e-83cc-95b288be08d9" tvg-name="Shop Channel (1080p) [Not 24/7]" tvg-logo="https://www.shopch.jp/com/images/common/logo_2021.png" group-title="🇯🇵 日本频道",Shop Channel (1080p) [Not 24/7]
+http://caonima.898757.xyz/l/MTMq-gI-BngCSF51ZQLpz2eWmOJzZiB5FFsb8kctSUn-9x-65HbYLxP_NJS3Bz1r/play
+
+#EXTINF:-1 tvg-id="stream-4e01c2c7-6a39-49a8-bab5-207a2c4a2ca6" tvg-name="TBS TV (Japan) (540p)" tvg-logo="https://i.imgur.com/dUn2GRn.png" group-title="🇯🇵 日本频道",TBS TV (Japan) (540p)
+http://caonima.898757.xyz/l/-HpkB62kbN2lLTsQv96jS9m8g2-04jvXG0B0ySWhCSzShsWvuEfVQhczemmpSVI2/play
+
+#EXTINF:-1 tvg-id="stream-650f56a9-00e8-4766-902a-ab3d635c0199" tvg-name="TV Tokyo (576p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/TV_Tokyo_%28Japanese%29_2023.svg/960px-TV_Tokyo_%28Japanese%29_2023.svg.png" group-title="🇯🇵 日本频道",TV Tokyo (576p)
+http://caonima.898757.xyz/l/wyCBSROmCi3J4Zv9LwZpmikWn3z3BDfLgtVI6n2MLQ31goKU821l7YYNkaacfu-J/play
+
+#EXTINF:-1 tvg-id="stream-84d9b37d-5fb2-430e-866c-64198b6ffaeb" tvg-name="Weathernews (720p)" tvg-logo="https://i.imgur.com/A8uRSTS.png" group-title="🇯🇵 日本频道",Weathernews (720p)
+http://caonima.898757.xyz/l/AlTsCyWeDJunbzrtDlo_Gqh1Zkf4ART1avOut-HSBzuuayueIsuTw6VbrwcUq4tK/play
+
+#EXTINF:-1 tvg-id="stream-81a68c28-f89e-4da2-9cc0-9467d264e236" tvg-name="日テレNEWS" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_47.png" group-title="🇯🇵 日本频道",日テレNEWS
+http://caonima.898757.xyz/l/-g9O-Lg3bg-wpt7GKpNk91B8xg07mf_nPdh0QkJUz40qTiYLvuH60Dh9fhCwrUjE/play
+
+#EXTINF:-1 tvg-id="stream-b942f873-0f84-4150-bb52-3c77bd2f94be" tvg-name="FNNプライムオンライン" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_108.png" group-title="🇯🇵 日本频道",FNNプライムオンライン
+http://caonima.898757.xyz/l/2wpr1YaIxE6IUMTiFLTr4N4vGacay8PIUTwvWZBNQMddfUNxduHDzMo6smfzPiqs/play
+
+#EXTINF:-1 tvg-id="stream-e3644657-ab71-41d3-961a-bc58408205ba" tvg-name="MBSニュース" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_115.png" group-title="🇯🇵 日本频道",MBSニュース
+http://caonima.898757.xyz/l/oocaU_3jSujA9am8vizTcYTb_qaJPUsJQEAAHKC1IbL-q4XPLPxkk1AonLWhTEkT/play
+
+#EXTINF:-1 tvg-id="stream-473273eb-49d4-4cf3-846e-b729b886344a" tvg-name="日テレNEWSセレクト" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_101.png" group-title="🇯🇵 日本频道",日テレNEWSセレクト
+http://caonima.898757.xyz/l/dijGfdNie1sg7u3gSj7TzC0WY5Zop0GuuDFd1rd_5LrdMuBAd04gj-PxTwci-oVR/play
+
+#EXTINF:-1 tvg-id="stream-ccea248f-2314-4e13-b00f-604d73ec6d8c" tvg-name="共同通信News" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_56.png" group-title="🇯🇵 日本频道",共同通信News
+http://caonima.898757.xyz/l/KWhMqTTDR4Hh5yAddCvgA5OD4RvEyjD34PkwGFO8qBT-SpMByAy1r_35A1yTMpAq/play
+
+#EXTINF:-1 tvg-id="stream-a91acef1-eaeb-4c9a-957f-32c48bbf414e" tvg-name="NewsWorld" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/newsworld.png" group-title="🇯🇵 日本频道",NewsWorld
+http://caonima.898757.xyz/l/tbgFi8esrsGW-aMK-rLmDOO6Ww20p8npkhuwXf9D54hNwoHKA9ghpSFS6FqkYKsj/play
+
+#EXTINF:-1 tvg-id="stream-5c7d59c7-d324-45fb-b8cf-3374f77ab647" tvg-name="オリコンニュース" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_54.png" group-title="🇯🇵 日本频道",オリコンニュース
+http://caonima.898757.xyz/l/_AabPpvT5lB9avM9izx8tc3xfTjI-Xt5IQwGpXfR7FWPUNScY3XVTcYxBWFWXmaV/play
+
+#EXTINF:-1 tvg-id="stream-deba0f26-611f-499a-9892-5221d10ee045" tvg-name="STOCK VOICE" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/stock_voice.png" group-title="🇯🇵 日本频道",STOCK VOICE
+http://caonima.898757.xyz/l/1eVWSfrs23MhT4x8ig9nu53MvOrr57xdZlg0rkCxYcVN4szCKl0QegDnb40c6ihB/play
+
+#EXTINF:-1 tvg-id="stream-f3d90934-1a82-4c26-86bf-a190d9881239" tvg-name="Bloomberg TV+" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bloomberg_tv.png" group-title="🇯🇵 日本频道",Bloomberg TV+
+http://caonima.898757.xyz/l/Q6DOjon8vSsOqUTB2Nq47Jun7I3YdxDshn5NMPqHc580IbTE2ToohS8alMwUQ0Zb/play
+
+#EXTINF:-1 tvg-id="stream-2be79bde-97a4-44e2-9b24-03f927415fc4" tvg-name="Euronews" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/euronews.png" group-title="🇯🇵 日本频道",Euronews
+http://caonima.898757.xyz/l/c7__fyHx2IsWij0QEr8sv0AoBqwCERV6qTETcTQnEFL1H-OhOpAG4Q9xCki9nLri/play
+
+#EXTINF:-1 tvg-id="stream-d01d9d11-c6e9-41c5-b3ee-aed554cc8491" tvg-name="Reuters 60" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/reuters_60.png" group-title="🇯🇵 日本频道",Reuters 60
+http://caonima.898757.xyz/l/hbTeSMR1Ge58dwtCyMqnwjVjySYgQTzt6uJmki30Jn-e9XCqySijeg0Bzw2XvKf4/play
+
+#EXTINF:-1 tvg-id="stream-278cfce7-e070-4b60-b598-ba6eb445502d" tvg-name="TOP BARÇA" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/top_barca.png" group-title="🇯🇵 日本频道",TOP BARÇA
+http://caonima.898757.xyz/l/26p5xPcKVsD18nwPtWpidwqd_ACLwMlbV5_UjnHuWK0fs5Dt2Q8BH5zM-l8SUDGM/play
+
+#EXTINF:-1 tvg-id="stream-6329685c-354a-4134-ba58-027bc7062598" tvg-name="NTV Pro Wrestling" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/ntv_pro_wrestling.png" group-title="🇯🇵 日本频道",NTV Pro Wrestling
+http://caonima.898757.xyz/l/_Ep3w36hFWsHpURKQMxwmJjjwj_JnxYiqHQbzBYgDtvn8-78ZfhY398EvCPLaXca/play
+
+#EXTINF:-1 tvg-id="stream-93d3875c-6c89-4a43-ad13-5029fd9244ce" tvg-name="刺激ストロングSPORTS" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_48.png" group-title="🇯🇵 日本频道",刺激ストロングSPORTS
+http://caonima.898757.xyz/l/esHABamIAXNsknLjSW4Ib5uBeaLtJPow3iMOKhRCKOmkzuZZlFF__2epqmYvCip4/play
+
+#EXTINF:-1 tvg-id="stream-08692e67-15dc-49f8-ae7a-6d9e8707ce3f" tvg-name="FUEL TV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fuel_tv.png" group-title="🇯🇵 日本频道",FUEL TV
+http://caonima.898757.xyz/l/CBBZ6YH90dMqilN1m2dkpKGiMAFhRY0C6ySsMOADvCYd7jPfxfxdV_woimOfMXBD/play
+
+#EXTINF:-1 tvg-id="stream-fd9f3f40-64f8-498c-9ffa-125e99dd3e8f" tvg-name="NEW KPOP" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/new_kpop.png" group-title="🇯🇵 日本频道",NEW KPOP
+http://caonima.898757.xyz/l/hHjEWVnDET2Ja_mJMcQgAPxgN9HPYXiNIgKdcnoQIWCmxCMUinZU-TzumU5scytv/play
+
+#EXTINF:-1 tvg-id="stream-8e8ba754-aa1d-4c29-ad35-dfb2455d5845" tvg-name="ムビドラTV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_34.png" group-title="🇯🇵 日本频道",ムビドラTV
+http://caonima.898757.xyz/l/1lvESEJdLdGJSay7xXLyvlxGrVGj3k27oP075-g9ixLrke1KqAWnbKlFVCGm0uGc/play
+
+#EXTINF:-1 tvg-id="stream-1d13f5f7-383d-4c64-a90f-b9e8a7b199e1" tvg-name="手塚プロダクションTV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_73.png" group-title="🇯🇵 日本频道",手塚プロダクションTV
+http://caonima.898757.xyz/l/LWPf2_SoN-713KBF90D_oAjFiBuZ4957LNK_dQMpUdRljK4hY2lG13_kG-eXYSBj/play
+
+#EXTINF:-1 tvg-id="stream-dbc4f6e3-eecf-43ab-aa89-7b2daac21635" tvg-name="しまじろうチャンネル" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_61.png" group-title="🇯🇵 日本频道",しまじろうチャンネル
+http://caonima.898757.xyz/l/BqDpsO-ECUsihIHxbTMFBVtaC2pTtDcmuUncSQOfYBjNRwaJkG_no16rI6mWbxnm/play
+
+#EXTINF:-1 tvg-id="stream-3f767dfa-d3f0-4944-8f87-f3dccaf3b414" tvg-name="キッズ" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_65.png" group-title="🇯🇵 日本频道",キッズ
+http://caonima.898757.xyz/l/Wg8zDsCQD0zw5IqVmObYZ3-mqhdiLA8QaRzF5hxPF85bvr2tCIc0QRehmTvJGWo2/play
+
+#EXTINF:-1 tvg-id="stream-0f97f9c8-d285-4da5-aefa-8572eef060ec" tvg-name="that’s 70s" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/thats_70s.png" group-title="🇯🇵 日本频道",that’s 70s
+http://caonima.898757.xyz/l/_rf-wwVmww27a-yz39eRvkjmI3aIDtZLyChz5G05EgnLmIKmuPvmHd7C1FZxwlRg/play
+
+#EXTINF:-1 tvg-id="stream-6947c2bc-1ae5-4c15-b1c3-ee6235ea31eb" tvg-name="that’s 80s" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/thats_80s.png" group-title="🇯🇵 日本频道",that’s 80s
+http://caonima.898757.xyz/l/pp8Qj78JqNXCJVMEHQ_6ddh_aEkD0W-SVEA1vOme82eGCg42QrimtIsUbXJ9Ahzq/play
+
+#EXTINF:-1 tvg-id="stream-eb7653be-ea40-4d8e-85d2-817a6cbb5f1d" tvg-name="that’s 90s00s" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/thats_90s00s.png" group-title="🇯🇵 日本频道",that’s 90s00s
+http://caonima.898757.xyz/l/mAMWReUytaXAKfDxXb-EZrWO4dSsif03KebxTt_j29i4Av9NyANN-MXNxCostyjb/play
+
+#EXTINF:-1 tvg-id="stream-4df3bea6-3db3-494e-9a16-9f8df6d63a73" tvg-name="that’s Rock" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/thats_rock.png" group-title="🇯🇵 日本频道",that’s Rock
+http://caonima.898757.xyz/l/OJkOiqy084w0msX5-P8BTeo6GYQOqP9d7cK9MBW_1IWI5_HHEx0fqeX9JgCa2KNu/play
+
+#EXTINF:-1 tvg-id="stream-d9ec5ca8-f66d-4205-9261-2ed6aac50f71" tvg-name="麻雀" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_74.png" group-title="🇯🇵 日本频道",麻雀
+http://caonima.898757.xyz/l/aCYNxrSiiPfucWDxBOFW49LRtSfcuSpCZzx042TZbo_l5-tGzSBQ0UJaNVFS4giZ/play
+
+#EXTINF:-1 tvg-id="stream-857145ac-c5a2-430c-b449-88a5a6977f38" tvg-name="パチンコ・パチスロ" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_35.png" group-title="🇯🇵 日本频道",パチンコ・パチスロ
+http://caonima.898757.xyz/l/9ohKotoY-D2CtCe4OaiT1bXJs5UcPdJnSlxslzu_JH0zyLoXJZAvYPKr93zJU69V/play
+
+#EXTINF:-1 tvg-id="stream-fe3eed73-30df-49cd-87b1-da1b4cb2e250" tvg-name="ぷれいば！" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_113.png" group-title="🇯🇵 日本频道",ぷれいば！
+http://caonima.898757.xyz/l/ByIUEviIwjaNXKOuEU2NhPu3bTrMiqFJGWghSDUIizAfQgyr6agwd8C7fjqsPEGl/play
+
+#EXTINF:-1 tvg-id="stream-a95391b4-6738-4394-a683-fa42a5dd1943" tvg-name="ワンニャンチャンネル" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_86.png" group-title="🇯🇵 日本频道",ワンニャンチャンネル
+http://caonima.898757.xyz/l/DlgyhVU4V8BKtYuVClEFzR5fMROF6CoqJCmdIHXBeTWiuB6S3MZi8f-01L_d4ZEk/play
+
+#EXTINF:-1 tvg-id="stream-c852e126-379a-4a04-9fe2-9719b8a1699e" tvg-name="九州・沖縄　街ネタ" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_114.png" group-title="🇯🇵 日本频道",九州・沖縄　街ネタ
+http://caonima.898757.xyz/l/SilU6ViKR3Xl5Pm2DcXZb856BOELPp52UhH7g2_9PWkDvraKPHJyDvjAHEZL-qf0/play
+
+#EXTINF:-1 tvg-id="stream-af47e957-7219-4e9d-8289-c7fc0eeba4ca" tvg-name="QVC" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/qvc.png" group-title="🇯🇵 日本频道",QVC
+http://caonima.898757.xyz/l/JSBgyrfjdZw5UMB1e4Vs_jSsAtB8OOqVMqLUgifQu_fMgXqwkfHC6HF4ovtIuCQA/play
+
+#EXTINF:-1 tvg-id="stream-5a88f15f-49d2-4800-9156-cc09371685d8" tvg-name="GSTV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/gstv.png" group-title="🇯🇵 日本频道",GSTV
+http://caonima.898757.xyz/l/_pYKJH5ftJS3mu3AWvxE_s9note2tmw6nDsKHhoHPK-MLLmxUtc8W-bDH9F8cJ7s/play
+
+#EXTINF:-1 tvg-id="stream-979063ab-b101-4c8c-b4e4-cc48115f4069" tvg-name="時代劇TV (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_samri.png" group-title="🇯🇵 日本频道",時代劇TV (FAST)
+http://caonima.898757.xyz/l/7aCIXfseW2BJK6shpHjOIotSwhL9dQ4TpaFBsiebX3L9zqH72oaH1YNEBS2tLsIV/play
+
+#EXTINF:-1 tvg-id="stream-6a5479c5-4713-4ee4-9e5f-4ded5157f6c3" tvg-name="LeminoTV (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/leminotv.png" group-title="🇯🇵 日本频道",LeminoTV (FAST)
+http://caonima.898757.xyz/l/pXgqRsT1MNaGCDep9DNC_vMwvUQlsGVbIfr-Jvpvj6vizI3kx3071hbuBeDQwEyu/play
+
+#EXTINF:-1 tvg-id="stream-592e4a9e-c029-4dbd-b38b-690904c3d164" tvg-name="エンタメ・アジア (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_asdrm.png" group-title="🇯🇵 日本频道",エンタメ・アジア (FAST)
+http://caonima.898757.xyz/l/Aa-eJJAz6O4LlLuH-AUkaSsXDsi_NVC7nmsyNntzOucG3yWCoWu12aIO0Gh9ohQM/play
+
+#EXTINF:-1 tvg-id="stream-81b0f474-8476-4702-bb77-ec10f04219c9" tvg-name="ビジネス・プレミアム (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_busns.png" group-title="🇯🇵 日本频道",ビジネス・プレミアム (FAST)
+http://caonima.898757.xyz/l/Zw48XkJCD39s6oU2RHBqQQ9vFziZ8q0j3V_zGn-rpKriJFZSzhdzTbj3_zN82RJN/play
+
+#EXTINF:-1 tvg-id="stream-c1f4cd3c-c93f-42cf-82f8-6f5baa60fb60" tvg-name="エンタメニュース (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_entns.png" group-title="🇯🇵 日本频道",エンタメニュース (FAST)
+http://caonima.898757.xyz/l/8dG6kEMImcOHx7S2_ltcfU9Lm1jNCzPmX9TeCBoRRzkIna4ZCVIohmRpnuYvPpku/play
+
+#EXTINF:-1 tvg-id="stream-63050afe-41d4-4644-8933-6130222c37e3" tvg-name="丸ごと九州 (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_news1.png" group-title="🇯🇵 日本频道",丸ごと九州 (FAST)
+http://caonima.898757.xyz/l/T1AA4aavP5ife8Sha9igmC5__kUSzO67ZrPcLMPot6Twik2wpBxKq0QWBiU6l64S/play
+
+#EXTINF:-1 tvg-id="stream-86a94530-add0-42f3-a96b-128bb692e127" tvg-name="ぴあ落語ざんまい (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_jpthp.png" group-title="🇯🇵 日本频道",ぴあ落語ざんまい (FAST)
+http://caonima.898757.xyz/l/FKQWNyWUyjO-di3wuBH_36TE2OcFzRNhgzPqfyoiPzkkSgtJu75v-BWOkBIZTmTB/play
+
+#EXTINF:-1 tvg-id="stream-d7cdf094-46a4-4129-ad4e-edc6c29935e4" tvg-name="FASHIONPLUS (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fashionplus.png" group-title="🇯🇵 日本频道",FASHIONPLUS (FAST)
+http://caonima.898757.xyz/l/wl-Fax2avY95zgHDc94-NOzHGk9Y-r2Vet5-C8WzjvBJgRRKMvDPWx_XwRoTr6Ue/play
+
+#EXTINF:-1 tvg-id="stream-3c1825a3-12a9-4b70-a8c1-894a2cdc6eef" tvg-name="囲碁・将棋ライト (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_goshogi.png" group-title="🇯🇵 日本频道",囲碁・将棋ライト (FAST)
+http://caonima.898757.xyz/l/6PrYh5NQOWgWxO-ukDhQ3Ua70_gXvN4D7929-BL4ntbkMJfhQpn4LyZu3xYRG7nD/play
+
+#EXTINF:-1 tvg-id="stream-1a336dbf-babf-4a18-bc55-3a57fb29d5a2" tvg-name="丸ごと北海道 (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_hokkaido.png" group-title="🇯🇵 日本频道",丸ごと北海道 (FAST)
+http://caonima.898757.xyz/l/PiBDUBC5OAYXkwuyFaYaCuPLWaRb8q1aDyD3ghOUmUC1hdiUlCk4DzjhAW6_Mdxj/play
+
+#EXTINF:-1 tvg-id="stream-28fc09c0-cee7-44f6-961a-8058669ec8bb" tvg-name="東海ロキポ (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_tokai.png" group-title="🇯🇵 日本频道",東海ロキポ (FAST)
+http://caonima.898757.xyz/l/kGIjgSpW2xyWBXRrUowHkjm_9g39HCpQhUlDhz3DygA6c7o1rDl5jiuYkuQTySg5/play
+
+#EXTINF:-1 tvg-id="stream-aaf9e9a7-459b-4592-ae68-0c59ba57998d" tvg-name="ペットTV (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_pett1.png" group-title="🇯🇵 日本频道",ペットTV (FAST)
+http://caonima.898757.xyz/l/dLqLAmogx_M8Bvf4DFHmY94zWNQrfCVrrRccjhrNlJy5bHJ-GXhXXzVMC_UzKTs5/play
+
+#EXTINF:-1 tvg-id="stream-3aa94953-525e-403a-b9ae-f48a77324207" tvg-name="キャンプ・アウトドア (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_camng.png" group-title="🇯🇵 日本频道",キャンプ・アウトドア (FAST)
+http://caonima.898757.xyz/l/7tSV1xROoN8RF3faFZOxr0WA2EKTSLuXxLg9jRq2IfMq47KbB2BP-o9N_sjRAaWw/play
+
+#EXTINF:-1 tvg-id="stream-d89015a9-a275-4bd1-b99f-fb62de2b5db1" tvg-name="今日のごはんなに? (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_travl.png" group-title="🇯🇵 日本频道",今日のごはんなに? (FAST)
+http://caonima.898757.xyz/l/O7dZ76BxeFMgB0X2L9afxjqnFIpRMizuKoHIaNCFKDu5FoqL3HHnCfZdyWlI0EAe/play
+
+#EXTINF:-1 tvg-id="stream-1cc092de-2dfd-40d7-9476-22d9b2d1336a" tvg-name="観るたび (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_recip.png" group-title="🇯🇵 日本频道",観るたび (FAST)
+http://caonima.898757.xyz/l/mdm6cjX5ULF5a_Rt_AYVjE39wZ6Ki0527a8wPSs8PAvKqTr3rkXHST7Hqc4fAS3Z/play
+
+#EXTINF:-1 tvg-id="stream-1207a1fc-92b5-4da7-b1fa-6291084ed5b6" tvg-name="GOLF LIFE (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/golf_life.png" group-title="🇯🇵 日本频道",GOLF LIFE (FAST)
+http://caonima.898757.xyz/l/mfEK6JwG9fPeCdHZoK_j95sOmI83wd8l3uCKAwtVSll4rt66WZG8ZiVCiPcMh1oy/play
+
+#EXTINF:-1 tvg-id="stream-3b3ef4ea-4c7a-43f2-8809-91b71dfcd7fd" tvg-name="アニマックス FREE (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_kids.png" group-title="🇯🇵 日本频道",アニマックス FREE (FAST)
+http://caonima.898757.xyz/l/Q8i_IZs_mzPht_Vf2IAOkgN6BJKMPHa5ponJwSbQqXKeQg8VFFNwXRP-IT37WoDa/play
+
+#EXTINF:-1 tvg-id="stream-11063904-21ab-44bd-9cd6-0e18bf40ab7f" tvg-name="韓流チャンネル (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_krdrm.png" group-title="🇯🇵 日本频道",韓流チャンネル (FAST)
+http://caonima.898757.xyz/l/zrImk7-v8mmgXJEeHiywn-2k9KRYViAoRqDJuJ06Lcd970Y_HmR7Mo-Z0FRebVSk/play
+
+#EXTINF:-1 tvg-id="stream-b2ec7eb5-b304-4960-9708-cb90d586f63d" tvg-name="Fishing Vision" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fishing_vision.png" group-title="🇯🇵 日本频道",Fishing Vision
+http://caonima.898757.xyz/l/KitZGdqt1RCZnPRXV0mtvuPzk8JD9XUv1ynao7xmD2Fg_VJqQXRI3rA_cJApFC_G/play
+
+#EXTINF:-1 tvg-id="stream-e6197b10-b209-44b2-a2af-5955572f66fd" tvg-name="JCOM BS" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/jcom_bs.png" group-title="🇯🇵 日本频道",JCOM BS
+http://caonima.898757.xyz/l/aAMU4Y6MS7IDPBT43e1l1wzBBFg3qW_NZEM0XlrPsYYrHhN7P385JqnX04M0uQ4x/play
+
+#EXTINF:-1 tvg-id="stream-c48fb3bc-39ce-4dc7-83c0-aee5460f9506" tvg-name="囲碁・将棋ライト (R)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_100.png" group-title="🇯🇵 日本频道",囲碁・将棋ライト (R)
+http://caonima.898757.xyz/l/AuxnhHLTLzn91n58umkCRfp0ETXHFJQmEZBIH-YJt8JjZIf1_Dh6J8Bka4ur_n_A/play
+
+#EXTINF:-1 tvg-id="stream-5442a505-c89c-452c-b12f-882b0865e10f" tvg-name="BBC News" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bbc_news.png" group-title="🇯🇵 日本频道",BBC News
+http://caonima.898757.xyz/l/SfJT3L9v0x7aQafeOjwiGLmT_TD5usZ8yjW819w54Ux2p2FIo4cfSoLwBOWi6NO-/play
+
+#EXTINF:-1 tvg-id="stream-63e79f3a-ca54-4dea-8b6d-13435de4e10e" tvg-name="Toei Channel" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/toei_channel.png" group-title="🇯🇵 日本频道",Toei Channel
+http://caonima.898757.xyz/l/rrUOryNwL59_MZq8okqLwzrvuZtnSIPnBky5h-P5AyWrdaZyak5rTF2bUIwgEOo9/play
+
+#EXTINF:-1 tvg-id="stream-80df24c4-0973-4e13-8511-30f15b262899" tvg-name="Movie Plus" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/movie_plus.png" group-title="🇯🇵 日本频道",Movie Plus
+http://caonima.898757.xyz/l/BiKK9EdCfKxu0RqmOm7KJJAVvjxGZTXjVhBcQ_QB3CrTqIk8q2GjgowW36WdElz9/play
+
+#EXTINF:-1 tvg-id="stream-d5ab6d7f-ac33-49fd-8641-770ca552a886" tvg-name="Eisei Gekijo" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/eisei_gekijo.png" group-title="🇯🇵 日本频道",Eisei Gekijo
+http://caonima.898757.xyz/l/IoTmiG7XfxHrQNm4jr2AOc7byoudl-0YegR4PObIWOKL3qIX9D4KQ3CY8B7diy1R/play
+
+#EXTINF:-1 tvg-id="stream-a5344861-4b33-45bb-a633-6cda1d471cec" tvg-name="Jidaigeki Senmon" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/jidaigeki_senmon.png" group-title="🇯🇵 日本频道",Jidaigeki Senmon
+http://caonima.898757.xyz/l/R9PPqoIGG_dEXN-oHndVay3AWReZRpfTeMjeBZTS1zHwn5b9nykL-Ud7URO64n09/play
+
+#EXTINF:-1 tvg-id="stream-079cf551-b043-4c3f-8836-1f7a81a3b1a1" tvg-name="Home Drama Channel" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/home_drama_channel.png" group-title="🇯🇵 日本频道",Home Drama Channel
+http://caonima.898757.xyz/l/vaNAHbMYqFyXFqWgeNJ4FixY7LEaS_9FQtNEYSs_btaw1J_DrlMr50R1LPHaGc7q/play
+
+#EXTINF:-1 tvg-id="stream-70c507cd-1cc0-4e67-8716-7e1ab508faa8" tvg-name="Channel Ginga" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/channel_ginga.png" group-title="🇯🇵 日本频道",Channel Ginga
+http://caonima.898757.xyz/l/sD4FOOXGMyyoLMw-yIEI9eqvbxPwBYqWCYZw2siD7VMuQXfJmWjzce7mV3ifA0jw/play
+
+#EXTINF:-1 tvg-id="stream-0dbdbe4d-ea4d-4e5e-8359-c4461deeca8b" tvg-name="LaLa TV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/lala_tv.png" group-title="🇯🇵 日本频道",LaLa TV
+http://caonima.898757.xyz/l/m6n_U4Ka34nVtVdRCmOMHv22YAqIlusOXRPYuUxwJofYDHZ3EAs3TM2BBcTXCFAg/play
+
+#EXTINF:-1 tvg-id="stream-a1a77f8d-cd42-486b-86d9-e8def59dee2a" tvg-name="Music Japan TV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/music_japan_tv.png" group-title="🇯🇵 日本频道",Music Japan TV
+http://caonima.898757.xyz/l/C1DHBxE7PfINt6dUT_TLsq1RvA0ZrG5OAIADdgHwMewaCII5QtneOW0b0n43d30N/play
+
+#EXTINF:-1 tvg-id="stream-e5a27f62-a43f-49a6-a177-fcd22f9f3794" tvg-name="Takarazuka Sky Stage" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/takarazuka_sky_stage.png" group-title="🇯🇵 日本频道",Takarazuka Sky Stage
+http://caonima.898757.xyz/l/zhv1eTnBjM7mSzlo6SyvgNRyVMFMcTBPoCXRXrT9kuNN1LK3SWxHuaDqg5R-RgEi/play
+
+#EXTINF:-1 tvg-id="stream-5999d124-c147-476e-a030-f24631657268" tvg-name="NHK World-Japan" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_world_japan.png" group-title="🇯🇵 日本频道",NHK World-Japan
+http://caonima.898757.xyz/l/s8UCQ4Y4l90Tnr4K3xzeY4oWkNX--cvpECbVQFmXDVBp3--8fLFzpJJyMxuuyBsG/play
+
+#EXTINF:-1 tvg-id="stream-997c0a20-0a88-4d56-8885-9b92826e1ecd" tvg-name="ショップチャンネル" tvg-logo="https://i.imgur.com/CCMAF7W.png" group-title="🇯🇵 日本频道",ショップチャンネル
+http://caonima.898757.xyz/l/CHQmWYxiJfKfi022X07NqhTv8siwQ1-rysqv0EZ3Mllk1fjRN-PJT9T95I8RFEnc/index.m3u8
+
+#EXTINF:-1 tvg-id="stream-e515368d-9811-4144-9bc5-e037adf62143" tvg-name="ウェザーニュースLiVE" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/106_whethernews.png" group-title="🇯🇵 日本频道",ウェザーニュースLiVE
+http://caonima.898757.xyz/l/oSpOK5Ka4JuKs-fQu8hW2_28vqSnLYrMfP1X_q8LEgLKGvtDVsftLf9cuZCSCZ_G/index.m3u8
+
+#EXTINF:-1 tvg-id="stream-ac0fad41-c3ef-4e48-bb01-feb567c072c3" tvg-name="TOKYO MX チャンネル" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/108_mx.png" group-title="🇯🇵 日本频道",TOKYO MX チャンネル
+http://caonima.898757.xyz/l/NTd5MT6D5KsCRumwUbaimtknvJ-Vi4oPSJStgn6YKvE1e2MqKYOOnS4EK2KQLIbZ/play
+
+#EXTINF:-1 tvg-id="stream-25c48e5e-a53a-4f70-a422-5bb0c1dcd904" tvg-name="日テレNEWS" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/104_ntvnews.png" group-title="🇯🇵 日本频道",日テレNEWS
+http://caonima.898757.xyz/l/Q8Xxjsa7ZyzaTXtLxw3GuXJ-k-nf_KwQXaLD9iTpXAHZc9FsMGiiqouJDTvaLKT9/index.m3u8
+
+#EXTINF:-1 tvg-id="stream-cfd7b569-ca2b-491e-a2e8-57ece5220c34" tvg-name="FNNプライムオンライン" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/105_fnn.png" group-title="🇯🇵 日本频道",FNNプライムオンライン
+http://caonima.898757.xyz/l/7KgfaJlCfAv4rYoXvRnhtX_TEtkXt6CNLYrmZPX_QaXhzzS-ZofQ-u838fcsY5C4/index.m3u8
+
+#EXTINF:-1 tvg-id="stream-627328e5-0d15-4b50-9a67-00d32d79e2f5" tvg-name="MBSニュース" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/106_mbs.png" group-title="🇯🇵 日本频道",MBSニュース
+http://caonima.898757.xyz/l/bItlG1nDbcVUrsA3Lskc_OFfkjERHH6f_lKaPXquDlgg_2fZsaQNZMDgny8OFCAU/index.m3u8
+
+#EXTINF:-1 tvg-id="stream-81014992-9c0a-42ca-8962-6bb64c98d171" tvg-name="NHK WORLD JAPAN" tvg-logo="https://i.imgur.com/Mhw1Ihk.png" group-title="🇯🇵 日本频道",NHK WORLD JAPAN
+http://caonima.898757.xyz/l/T38Cr_YMeo0Z_7pJVdk6k2XX1OjuedrrOYDCJV-s0wQXrW8x_2uzbtUcT6rp9dSS/index.m3u8
+
+#EXTINF:-1 tvg-id="stream-96ee9443-4d74-4bb1-baf8-9a360613fd6f" tvg-name="刺激ストロング" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_40.png" group-title="🇯🇵 日本频道",刺激ストロング
+http://caonima.898757.xyz/l/BOzH74tF4qgwuvKrTn-mPaHt9MdvxXyjqT6fLH0IHWZGu9dpkxQQGL3d8isQPXB7/index.m3u8
+
+#EXTINF:-1 tvg-id="stream-105191b5-8bfe-4576-bdfa-04f5bfcc2f77" tvg-name="Weather News" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/weather_news.png" group-title="🇯🇵 日本频道",Weather News
+http://caonima.898757.xyz/l/1eWjVTTifQxIui1QHjT98_E5J3_UUpCzdZipUoOFTDlWWrgi9BCUEwtxE1fq57FP/index.m3u8
+
+#EXTINF:-1 tvg-id="stream-b6306c2e-e20f-40bb-94b1-04b3f49c872e" tvg-name="TOP BARÇA" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/top_barca.png" group-title="🇯🇵 日本频道",TOP BARÇA
+http://caonima.898757.xyz/l/w9ireyPPXRcHy5lrfUZGTQQp1wahlgQsuH67oKLqILq8m4OVNBVjBJNh5BQdW6yE/index.m3u8
+
+#EXTINF:-1 tvg-id="stream-773b5ed4-94d4-4c4c-9444-324a6a16a381" tvg-name="NHK World-Japan" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_world_japan.png" group-title="🇯🇵 日本频道",NHK World-Japan
+http://caonima.898757.xyz/l/HjUf2CdNX_QFw-z3WgXEnim4OgVONTqJYjKMKN97VRnAz88D-PQ3PgNmitsLYF-s/index.m3u8
