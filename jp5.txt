@@ -1,5 +1,49 @@
 #EXTM3U url-tvg="https://linxei.biz.id/epg/kai-epg.xml" tvg-shift=0 m3uautoload=1
 
+#EXTINF:-1 tvg-id="stream-c46d244f-deac-4688-96a6-fddd01558261" tvg-name="NHK G HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6f/NHK%E7%B7%8F%E5%90%88%E3%83%AD%E3%82%B42020-.png" group-title="🇯🇵 日本频道",NHK G HD
+http://caonima.898757.xyz/l/P-LvHaLNSuSI-HJAG8Qy5H4u8JiupXL32VJKVEKE3-HiPsdzKklA6f4XfAYfd_Su/play
+
+#EXTINF:-1 tvg-id="stream-14a821e8-0fbf-4a7f-9169-474434cb3143" tvg-name="NHK E HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/aa/NHKE%E3%83%86%E3%83%AC%E3%83%AD%E3%82%B42020-.png" group-title="🇯🇵 日本频道",NHK E HD
+http://caonima.898757.xyz/l/JxYgkAFIy8ucqxmEegTic5Dx9VgEj5rAu0n3r6xt0ZOZk7nmhOQ5TwOq_2H4-aHQ/play
+
+#EXTINF:-1 tvg-id="stream-7e75e094-cc8d-4e24-8269-1ae0c6b1c828" tvg-name="NTV HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Nippon_TV_logo_2014.svg/2560px-Nippon_TV_logo_2014.svg.png" group-title="🇯🇵 日本频道",NTV HD
+http://caonima.898757.xyz/l/92hh5u3MrWvs7xn5iVjwf3r2WLIzRhytp2cjgoxdBpWaFMhkbJkk4rOVr86rAtIc/play
+
+#EXTINF:-1 tvg-id="stream-ebd641ff-344f-40ae-981a-c70d23f948c0" tvg-name="TBS HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Tokyo_Broadcasting_System_logo_2020.svg/2560px-Tokyo_Broadcasting_System_logo_2020.svg.png" group-title="🇯🇵 日本频道",TBS HD
+http://caonima.898757.xyz/l/p_rW7tc9M8r-Ukjq7qBpKB-iqqc7M98SWWMKvWvXNDAFYSBAnDDnSnF6k8Iw_8-8/play
+
+#EXTINF:-1 tvg-id="stream-21867040-a977-4879-807c-6d4d0d79c362" tvg-name="Fuji TV HD" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/6/65/Fuji_TV_Logo.svg/1049px-Fuji_TV_Logo.svg.png" group-title="🇯🇵 日本频道",Fuji TV HD
+http://caonima.898757.xyz/l/sF6a9KV8Vx-C4kprDbza2ojePU1ZggamTIfe1Cn6kitXoJG17m5p1t0hMXGPPSDx/play
+
+#EXTINF:-1 tvg-id="stream-eb29750b-b8de-499b-b44c-d23872f2ee39" tvg-name="TV Asahi HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/TV_Asahi_Logo.svg/3840px-TV_Asahi_Logo.svg.png" group-title="🇯🇵 日本频道",TV Asahi HD
+http://caonima.898757.xyz/l/3nXuuC6Z88s0E8otiI5IDOmfSYsf5OQlo_IZSok0SbEItqUSjn4cb1gMBTJaLHXs/play
+
+#EXTINF:-1 tvg-id="stream-a0879429-d7cf-4c7e-8522-5ce66783e9b6" tvg-name="TV Tokyo HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/TV_Tokyo_logo_2023.svg/2560px-TV_Tokyo_logo_2023.svg.png" group-title="🇯🇵 日本频道",TV Tokyo HD
+http://caonima.898757.xyz/l/ULoFrQ_Tyfo_NA4M2zjMz_a_GgytFoPLq2cU5yqkFcmOt8nXCVhVbyLJfmIxFNVN/play
+
+#EXTINF:-1 tvg-id="stream-0be505d3-63df-4397-b8e4-d7598066b941" tvg-name="TOKYO MX1 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Tokyo_metropolitan_television_logo_%28rainbow%29.svg/2560px-Tokyo_metropolitan_television_logo_%28rainbow%29.svg.png" group-title="🇯🇵 日本频道",TOKYO MX1 HD
+http://caonima.898757.xyz/l/_ErGcRnwcTypO0A9dp1nTviVyYdOJYnlgBCSU0H89LcIFEFMjBV2KUhCFsNRf6dU/play
+
+#EXTINF:-1 tvg-id="stream-68f52aea-1b6d-40e8-a033-67bf8e8e719c" tvg-name="NHK G" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6f/NHK%E7%B7%8F%E5%90%88%E3%83%AD%E3%82%B42020-.png" group-title="🇯🇵 日本频道",NHK G
+http://caonima.898757.xyz/l/6bimCyn5AcwNfRTjvTUtz1y-4kFLNZD7carpFnKHN7tZLcBtmc7jQHweNnraJfU_/play
+
+#EXTINF:-1 tvg-id="stream-6d66a831-24e2-4157-ad4d-f60c9d314a3c" tvg-name="NHK E" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/aa/NHKE%E3%83%86%E3%83%AC%E3%83%AD%E3%82%B42020-.png" group-title="🇯🇵 日本频道",NHK E
+http://caonima.898757.xyz/l/_F5LhHi3BSq07gq1DxI4ot2GFuLkeGT0wnGuOaVXqy0kvEzZ_tCRr5WKgNmVLewA/play
+
+#EXTINF:-1 tvg-id="stream-f87d082a-321b-4eae-8141-64d281207183" tvg-name="NTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Nippon_TV_logo_2014.svg/2560px-Nippon_TV_logo_2014.svg.png" group-title="🇯🇵 日本频道",NTV
+http://caonima.898757.xyz/l/B_8aYMnATKpj5rf6KGZQWYgYxQtc0JenQwtqtN2t8705XdbA7_jcNCdqtNackjR2/play
+
+#EXTINF:-1 tvg-id="stream-4bce0152-eba8-4d65-8c66-f46cdd0b8d98" tvg-name="TBS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Tokyo_Broadcasting_System_logo_2020.svg/2560px-Tokyo_Broadcasting_System_logo_2020.svg.png" group-title="🇯🇵 日本频道",TBS
+http://caonima.898757.xyz/l/1IKX8xI0PE_KR1tQtBcJCj2bT2I6Wp-mrMWM7CZoCVRXyYFzl8CCkut2LR00Ktr5/play
+
+#EXTINF:-1 tvg-id="stream-11554d21-130b-460b-b78a-48ea30823d2c" tvg-name="Fuji TV" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/6/65/Fuji_TV_Logo.svg/1049px-Fuji_TV_Logo.svg.png" group-title="🇯🇵 日本频道",Fuji TV
+http://caonima.898757.xyz/l/6_3RLHYsw_VWL2X2yZjzq8MomyMgKu2Gr9xtKOovyZaNgcHI1DvuQVnlwd3vPFk5/play
+
+#EXTINF:-1 tvg-id="stream-3f294ed5-a2e1-434c-8f7d-bb1f89ec18e3" tvg-name="TV Asahi" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/TV_Asahi_Logo.svg/3840px-TV_Asahi_Logo.svg.png" group-title="🇯🇵 日本频道",TV Asahi
+http://caonima.898757.xyz/l/tO2_49AUTRVSFTj0HBQ7emYagonxP0D52uftPt3jyq7ABwU2CBN9GylikNPD0w-_/play
+
+#EXTINF:-1 tvg-id="stream-c34e555d-d1a7-4caa-bf96-bbae7bd742b3" tvg-name="TV Tokyo" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/TV_Tokyo_logo_2023.svg/2560px-TV_Tokyo_logo_2023.svg.png" group-title="🇯🇵 日本频道",TV Tokyo
+http://caonima.898757.xyz/l/0soPzGRV5wBUwhg7dh1_L_sTI-cuVMcHYrS9gvaI4Xl9r0p94nc7WaXvELYz3nW2/play
 
 #EXTINF:-1 tvg-id="stream-bfe395aa-dd0e-4b14-ac49-40f0b6354924" tvg-name="TOKYO MX1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Tokyo_metropolitan_television_logo_%28rainbow%29.svg/2560px-Tokyo_metropolitan_television_logo_%28rainbow%29.svg.png" group-title="🇯🇵 日本频道",TOKYO MX1
 http://caonima.898757.xyz/l/KRyovD2UZzLzCh3FhyH-N9Y2GotMoNAZVXmDjS48Ja4P9YdRsWYYtrGlTKkKI_Dg/play
@@ -183,51 +227,6 @@ http://caonima.898757.xyz/l/2ZxZtBPr0zvQgvg1l98e36lXUsYVQDhyKknSRWg1ye4DD276TcwI
 
 #EXTINF:-1 tvg-id="stream-5e17a73b-c192-47b6-b717-2e0dd9bc71d4" tvg-name="TBS News" tvg-logo="https://www.lyngsat.com/logo/tv/tt/tbs-news-jp.png" group-title="🇯🇵 日本频道",TBS News
 http://caonima.898757.xyz/l/ddOwFiHIkR78IJjysH-MtsQd-aHeXGLTeTq97-Wqb_j0bNmkcgiA-C47GOrplNVA/play
-
-#EXTINF:-1 tvg-id="stream-c46d244f-deac-4688-96a6-fddd01558261" tvg-name="NHK G HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6f/NHK%E7%B7%8F%E5%90%88%E3%83%AD%E3%82%B42020-.png" group-title="🇯🇵 日本频道",NHK G HD
-http://caonima.898757.xyz/l/P-LvHaLNSuSI-HJAG8Qy5H4u8JiupXL32VJKVEKE3-HiPsdzKklA6f4XfAYfd_Su/play
-
-#EXTINF:-1 tvg-id="stream-14a821e8-0fbf-4a7f-9169-474434cb3143" tvg-name="NHK E HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/aa/NHKE%E3%83%86%E3%83%AC%E3%83%AD%E3%82%B42020-.png" group-title="🇯🇵 日本频道",NHK E HD
-http://caonima.898757.xyz/l/JxYgkAFIy8ucqxmEegTic5Dx9VgEj5rAu0n3r6xt0ZOZk7nmhOQ5TwOq_2H4-aHQ/play
-
-#EXTINF:-1 tvg-id="stream-7e75e094-cc8d-4e24-8269-1ae0c6b1c828" tvg-name="NTV HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Nippon_TV_logo_2014.svg/2560px-Nippon_TV_logo_2014.svg.png" group-title="🇯🇵 日本频道",NTV HD
-http://caonima.898757.xyz/l/92hh5u3MrWvs7xn5iVjwf3r2WLIzRhytp2cjgoxdBpWaFMhkbJkk4rOVr86rAtIc/play
-
-#EXTINF:-1 tvg-id="stream-ebd641ff-344f-40ae-981a-c70d23f948c0" tvg-name="TBS HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Tokyo_Broadcasting_System_logo_2020.svg/2560px-Tokyo_Broadcasting_System_logo_2020.svg.png" group-title="🇯🇵 日本频道",TBS HD
-http://caonima.898757.xyz/l/p_rW7tc9M8r-Ukjq7qBpKB-iqqc7M98SWWMKvWvXNDAFYSBAnDDnSnF6k8Iw_8-8/play
-
-#EXTINF:-1 tvg-id="stream-21867040-a977-4879-807c-6d4d0d79c362" tvg-name="Fuji TV HD" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/6/65/Fuji_TV_Logo.svg/1049px-Fuji_TV_Logo.svg.png" group-title="🇯🇵 日本频道",Fuji TV HD
-http://caonima.898757.xyz/l/sF6a9KV8Vx-C4kprDbza2ojePU1ZggamTIfe1Cn6kitXoJG17m5p1t0hMXGPPSDx/play
-
-#EXTINF:-1 tvg-id="stream-eb29750b-b8de-499b-b44c-d23872f2ee39" tvg-name="TV Asahi HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/TV_Asahi_Logo.svg/3840px-TV_Asahi_Logo.svg.png" group-title="🇯🇵 日本频道",TV Asahi HD
-http://caonima.898757.xyz/l/3nXuuC6Z88s0E8otiI5IDOmfSYsf5OQlo_IZSok0SbEItqUSjn4cb1gMBTJaLHXs/play
-
-#EXTINF:-1 tvg-id="stream-a0879429-d7cf-4c7e-8522-5ce66783e9b6" tvg-name="TV Tokyo HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/TV_Tokyo_logo_2023.svg/2560px-TV_Tokyo_logo_2023.svg.png" group-title="🇯🇵 日本频道",TV Tokyo HD
-http://caonima.898757.xyz/l/ULoFrQ_Tyfo_NA4M2zjMz_a_GgytFoPLq2cU5yqkFcmOt8nXCVhVbyLJfmIxFNVN/play
-
-#EXTINF:-1 tvg-id="stream-0be505d3-63df-4397-b8e4-d7598066b941" tvg-name="TOKYO MX1 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Tokyo_metropolitan_television_logo_%28rainbow%29.svg/2560px-Tokyo_metropolitan_television_logo_%28rainbow%29.svg.png" group-title="🇯🇵 日本频道",TOKYO MX1 HD
-http://caonima.898757.xyz/l/_ErGcRnwcTypO0A9dp1nTviVyYdOJYnlgBCSU0H89LcIFEFMjBV2KUhCFsNRf6dU/play
-
-#EXTINF:-1 tvg-id="stream-68f52aea-1b6d-40e8-a033-67bf8e8e719c" tvg-name="NHK G" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6f/NHK%E7%B7%8F%E5%90%88%E3%83%AD%E3%82%B42020-.png" group-title="🇯🇵 日本频道",NHK G
-http://caonima.898757.xyz/l/6bimCyn5AcwNfRTjvTUtz1y-4kFLNZD7carpFnKHN7tZLcBtmc7jQHweNnraJfU_/play
-
-#EXTINF:-1 tvg-id="stream-6d66a831-24e2-4157-ad4d-f60c9d314a3c" tvg-name="NHK E" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/aa/NHKE%E3%83%86%E3%83%AC%E3%83%AD%E3%82%B42020-.png" group-title="🇯🇵 日本频道",NHK E
-http://caonima.898757.xyz/l/_F5LhHi3BSq07gq1DxI4ot2GFuLkeGT0wnGuOaVXqy0kvEzZ_tCRr5WKgNmVLewA/play
-
-#EXTINF:-1 tvg-id="stream-f87d082a-321b-4eae-8141-64d281207183" tvg-name="NTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Nippon_TV_logo_2014.svg/2560px-Nippon_TV_logo_2014.svg.png" group-title="🇯🇵 日本频道",NTV
-http://caonima.898757.xyz/l/B_8aYMnATKpj5rf6KGZQWYgYxQtc0JenQwtqtN2t8705XdbA7_jcNCdqtNackjR2/play
-
-#EXTINF:-1 tvg-id="stream-4bce0152-eba8-4d65-8c66-f46cdd0b8d98" tvg-name="TBS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Tokyo_Broadcasting_System_logo_2020.svg/2560px-Tokyo_Broadcasting_System_logo_2020.svg.png" group-title="🇯🇵 日本频道",TBS
-http://caonima.898757.xyz/l/1IKX8xI0PE_KR1tQtBcJCj2bT2I6Wp-mrMWM7CZoCVRXyYFzl8CCkut2LR00Ktr5/play
-
-#EXTINF:-1 tvg-id="stream-11554d21-130b-460b-b78a-48ea30823d2c" tvg-name="Fuji TV" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/6/65/Fuji_TV_Logo.svg/1049px-Fuji_TV_Logo.svg.png" group-title="🇯🇵 日本频道",Fuji TV
-http://caonima.898757.xyz/l/6_3RLHYsw_VWL2X2yZjzq8MomyMgKu2Gr9xtKOovyZaNgcHI1DvuQVnlwd3vPFk5/play
-
-#EXTINF:-1 tvg-id="stream-3f294ed5-a2e1-434c-8f7d-bb1f89ec18e3" tvg-name="TV Asahi" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/TV_Asahi_Logo.svg/3840px-TV_Asahi_Logo.svg.png" group-title="🇯🇵 日本频道",TV Asahi
-http://caonima.898757.xyz/l/tO2_49AUTRVSFTj0HBQ7emYagonxP0D52uftPt3jyq7ABwU2CBN9GylikNPD0w-_/play
-
-#EXTINF:-1 tvg-id="stream-c34e555d-d1a7-4caa-bf96-bbae7bd742b3" tvg-name="TV Tokyo" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/TV_Tokyo_logo_2023.svg/2560px-TV_Tokyo_logo_2023.svg.png" group-title="🇯🇵 日本频道",TV Tokyo
-http://caonima.898757.xyz/l/0soPzGRV5wBUwhg7dh1_L_sTI-cuVMcHYrS9gvaI4Xl9r0p94nc7WaXvELYz3nW2/play
 
 #EXTINF:-1 tvg-id="stream-d8e5e4ec-3731-4f92-a74b-258fd4536397" tvg-name="CGNTV Japan (1080p)" tvg-logo="https://i.imgur.com/5LNZeVq.png" group-title="🇯🇵 日本频道",CGNTV Japan (1080p)
 http://caonima.898757.xyz/l/0LoEaZ9BtqY9xFOfc4BJHoHuft-F2emenYCRK1YnPwGasWt1ZBdkPpATERyhU23O/play
