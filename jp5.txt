@@ -1,10 +1,5 @@
 #EXTM3U url-tvg="https://linxei.biz.id/epg/kai-epg.xml" tvg-shift=0 m3uautoload=1
 
-#EXTINF:-1 tvg-id="stream-08863284-c2b4-4d5b-9888-0a5832eaa302" tvg-name="NHK BSP4K JP" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/6e/NHK_BSP4K_2023logo.svg" group-title="🌈 4K UHD",NHK BSP4K JP
-http://caonima.898757.xyz/l/bYSJcmGe9l28IU78seUNLzFnp7kOxkGX_oT8Nqhktf5PpEVHV6u37SmRLgnlRfMc/index.m3u8
-
-#EXTINF:-1 tvg-id="stream-d3d836ef-81ad-4824-b067-2262fc39f2b4" tvg-name="NHK BS8K JP" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/c0/NHK_BS8K_%282020%29.svg" group-title="🌈 4K UHD",NHK BS8K JP
-http://caonima.898757.xyz/l/0aGm2KGHPS8o7gxXIWhK_Cpq5a17SKE6kBo2moegIn1SJ3Z4rFVixfR79dbimKnc/index.m3u8
 
 #EXTINF:-1 tvg-id="stream-bfe395aa-dd0e-4b14-ac49-40f0b6354924" tvg-name="TOKYO MX1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Tokyo_metropolitan_television_logo_%28rainbow%29.svg/2560px-Tokyo_metropolitan_television_logo_%28rainbow%29.svg.png" group-title="🇯🇵 日本频道",TOKYO MX1
 http://caonima.898757.xyz/l/KRyovD2UZzLzCh3FhyH-N9Y2GotMoNAZVXmDjS48Ja4P9YdRsWYYtrGlTKkKI_Dg/play
