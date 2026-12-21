@@ -1,17 +1,17 @@
 日本,#genre#
 NHK BS 4K,sop://br4.gmtv.net:80/20177
-NHK総合,vstc://6380
+NHK 総合,vstc://6380
 NHK 総合大阪,sop://br4.gmtv.net:80/20179
 NHK Eテレ,vstc://6381
 日テレ,vstc://6382
-日テレ,sop://br4.gmtv.net:80/20200
+日テレ2,sop://br4.gmtv.net:80/20200
 フジテレビ,vstc://6386
-フジテレビ,sop://br4.gmtv.net:80/20194
+フジテレビ2,sop://br4.gmtv.net:80/20194
 TBSテレビ,vstc://6384
 テレビ東京,vstc://6385
-テレビ東京,sop://br4.gmtv.net:80/20193
+テレビ東京2,sop://br4.gmtv.net:80/20193
 テレビ朝日,vstc://6383
-テレビ朝日,sop://br4.gmtv.net:80/20191
+テレビ朝日2,sop://br4.gmtv.net:80/20191
 テレビ大阪,sop://br4.gmtv.net:80/20166
 WOWOWライブ,vstc://6389
 WOWOW ライブ,sop://br4.gmtv.net:80/20185
