@@ -133,5 +133,34 @@ WOWOWライ,p3p://focus169.org:35351/641a1f510005dcacbf64103357d547ba
 衛星劇場 J,p3p://focus169.org:35351/641a18b90000c5aabf4a4d231be33905
 日本テレビ J,p3p://focus169.org:35351/641a190f000d952dbf4ba061442b10e3
 
+日本J2,#genre#
+#EXTINF:-1 tvg-name="日本テレビ" tvg-logo="https://live.fanmingming.cn/tv/%E6%97%A5%E6%9C%AC%E3%83%86%E3%83%AC%E3%83%93.png" group-title="🏵️日本頻道🏵️",日本テレビ
+tvbus://4XMzt7BWDwa7rr4Fv2K41JJr87qxknTGL5bwsFMBdycqRwb9C9
+#EXTINF:-1 tvg-name="フジテレビ" tvg-logo="https://live.fanmingming.cn/tv/%E3%83%95%E3%82%B8%E3%83%86%E3%83%AC%E3%83%93.png" group-title="🏵️日本頻道🏵️",フジテレビ
+tvbus://3rifeB337ZT1PaU3gybwt1EXsu8q2AwRdqmKsg5rE7mNcFKvnf
+#EXTINF:-1 tvg-name="テレビ東京" tvg-logo="https://live.fanmingming.cn/tv/%E3%83%86%E3%83%AC%E3%83%93%E6%9D%B1%E4%BA%AC.png" group-title="🏵️日本頻道🏵️",テレビ東京
+tvbus://4ooB6TiCSgW5efimri5mopSFHXhUjRwyn4JbogjsuNBehLgXeb
+#EXTINF:-1 tvg-name="テレビ朝日" tvg-logo="https://live.fanmingming.cn/tv/%E3%83%86%E3%83%AC%E3%83%93%E6%9C%9D%E6%97%A5.png" group-title="🏵️日本頻道🏵️",テレビ朝日
+tvbus://4p48YP99nuPhCFCGXQptjzF9V3Yrme1kJGLAa7koCbr1RCpYZY
+#EXTINF:-1 tvg-name="ゴルフネットワーク" tvg-logo="https://live.fanmingming.cn/tv/%E3%82%B4%E3%83%AB%E3%83%95%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF.png" group-title="🏵️日本頻道🏵️",ゴルフネットワーク
+tvbus://3Ukf7aivqxXdM1ER41Tk2dJSRTXyJWMC5SK9gKi6o6tiLNqj7z
+#EXTINF:-1 tvg-name="WOWOWライブ" tvg-logo="https://live.fanmingming.cn/tv/WOWOW%E3%83%A9%E3%82%A4%E3%83%96.png" group-title="🏵️日本頻道🏵️",WOWOWライブ
+tvbus://4DSAER57QRNkT59qUpjA2XvCNnngh4ATf4UpoR6q3T8yHwMJhx
+#EXTINF:-1 tvg-name="WOWOWプラス" tvg-logo="https://live.fanmingming.cn/tv/WOWOW%E3%83%97%E3%83%A9%E3%82%B9.png" group-title="🏵️日本頻道🏵️",WOWOWプラス
+tvbus://3jo3W2ZwonjToKppLXJKfc2ERcP7SU8qvPP27DD36AJMABWWue
+#EXTINF:-1 tvg-name="WOWOWシネマ" tvg-logo="https://live.fanmingming.cn/tv/WOWOW%E3%82%B7%E3%83%8D%E3%83%9E.png" group-title="🏵️日本頻道🏵️",WOWOWシネマ
+tvbus://3HXy2sDJV7uFidQZkj1zpSgGHxxajCVT51BSvVK7j34DP1RVXK
+#EXTINF:-1 tvg-name="TBSテレビ" tvg-logo="https://live.fanmingming.cn/tv/TBS%E3%83%86%E3%83%AC%E3%83%93.png" group-title="🏵️日本頻道🏵️",TBSテレビ
+tvbus://3Sar2XCAcbqN4BUBUhtBZdFfpn1oyGcP5VZxzeb82gFknY85Na
+#EXTINF:-1 tvg-name="NHK総合" tvg-logo="https://live.fanmingming.cn/tv/NHK%E7%B7%8F%E5%90%88.png" group-title="🏵️日本頻道🏵️",NHK総合
+tvbus://4NtAoVZxHPEavgcVKcxEeNtaVdwcm9mtC4JuivVNXf8Mwy4Sf6
+#EXTINF:-1 tvg-name="NHK Eテレ" tvg-logo="https://live.fanmingming.cn/tv/NHK+E%E3%83%86%E3%83%AC.png" group-title="🏵️日本頻道🏵️",NHK Eテレ
+tvbus://39uPeeKfFRnAgxL2LvYwVJj7ZruRzSmbcMLnRYv7AsZeEhLf7q
+#EXTINF:-1 tvg-name="BSプレミアム" tvg-logo="https://live.fanmingming.cn/tv/BS%E3%83%97%E3%83%AC%E3%83%9F%E3%82%A2%E3%83%A0.png" group-title="🏵️日本頻道🏵️",BSプレミアム
+tvbus://4iSy8LeUhSowppzjUx4tNetvTSNd24X12gRQyk8KqXQVHbBoNE
+#EXTINF:-1 tvg-name="ＢＳアニマックス" tvg-logo="https://live.fanmingming.cn/tv/%EF%BC%A2%EF%BC%B3%E3%82%A2%E3%83%8B%E3%83%9E%E3%83%83%E3%82%AF%E3%82%B9.png" group-title="🏵️日本頻道🏵️",ＢＳアニマックス
+tvbus://4fZChsmBBsCCmrZ1AFMGajnWcnsYJN4JQmSzLt7AMPeH2NrY79
+#EXTINF:-1 tvg-name="チャンネル銀河" tvg-logo="https://live.fanmingming.cn/tv/%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB%E9%8A%80%E6%B2%B3.png" group-title="🏵️日本頻道🏵️",チャンネル銀河
+
 
 
