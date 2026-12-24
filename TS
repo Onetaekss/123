@@ -162,5 +162,11 @@ tvbus://4iSy8LeUhSowppzjUx4tNetvTSNd24X12gRQyk8KqXQVHbBoNE
 tvbus://4fZChsmBBsCCmrZ1AFMGajnWcnsYJN4JQmSzLt7AMPeH2NrY79
 #EXTINF:-1 tvg-name="チャンネル銀河" tvg-logo="https://live.fanmingming.cn/tv/%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB%E9%8A%80%E6%B2%B3.png" group-title="🏵️日本頻道🏵️",チャンネル銀河
 
-
+🏵️日本頻道🏵️,#genre#
+時代劇専門チャンネル,tvbus://4TRy6sN7tGafzdcHKN45Pggf8u42Rhui798Z4Bw77W7hKpYQuy
+日本テレビ,tvbus://3DZPvXV1xmAq2bRcyiTqfvWD6NnDq3uGYwhWuZcWxDU3aSqhup
+フジテレビ,tvbus://3WeVLdoR6CpKZj1hp15AeU7Wp6imr2sxjJXZx2FUDnZN8TZxDk
+テレビ東京,tvbus://3Q91TZjFd9KGYA4NRh4qp8Yesgsca4RPCcQv9z8zrAE2yLaCtB
+テレビ朝日,tvbus://3giVFFibFpgiEKY8heLZEPXWbTanwJRhWJhTUSBkERHE3hcY4g
+TBSテレビ,tvbus://3W3DpCCfbdSND6Sbk8qqTndJ4kqT32PNsrAErnv1VVnvEThqLJ
 
