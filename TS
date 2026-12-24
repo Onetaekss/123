@@ -24,3 +24,10 @@ TBSテレビ,p8p://17273
 テレビ東京,tvbus://3XwNrqo3TFAWcYU992BFpJV9FSUv5SnYQHAe97m1mpEkN2LFpd
 TBS チャンネル,tvbus://3iRsi4u7MafxQWJy49ZjKAZwUTdUQbyLLvkRxvKbmYW7xq7zq8
 テレビ大阪,tvbus://37QZNzyxDqV8D8UZDoDYGzMsQWSFNc23Uw2GqKw5qJyiNgEtgB
+
+日本ts2,#genre#
+日本テレビ,p8p://17271
+テレビ朝日,p8p://17272
+TBSテレビ,p8p://17273
+テレビ東京,p8p://17274
+フジテレビ,p8p://17275
