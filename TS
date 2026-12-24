@@ -17,3 +17,10 @@ TBSテレビ,p8p://17273
 テレビ東京,p8p://17274
 フジテレビ,p8p://17275
 
+日本ts,#genre#
+フジテレビ,tvbus://4TfgQv2wjHBqVLNYNqoGspvkXTWBP4P6LKZZDivDDbodeQQfUG
+日テレ,tvbus://37vvEaBqjnMaDyujwQ5DU2b7w3S3us3Dfsvf97pCyXzefyuder
+テレビ朝日,tvbus://36tP65iec1C2BGqqKmeFboU7MC6X3B6k35QTtKztyWwtv7njbP
+テレビ東京,tvbus://3XwNrqo3TFAWcYU992BFpJV9FSUv5SnYQHAe97m1mpEkN2LFpd
+TBS チャンネル,tvbus://3iRsi4u7MafxQWJy49ZjKAZwUTdUQbyLLvkRxvKbmYW7xq7zq8
+テレビ大阪,tvbus://37QZNzyxDqV8D8UZDoDYGzMsQWSFNc23Uw2GqKw5qJyiNgEtgB
