@@ -1,23 +1,18 @@
-日本,#genre#
+日本 VSTL,#genre#
 日テレ,vstc://6382
 フジテレビ,vstc://6386
 TBSテレビ,vstc://6384
 テレビ朝日,vstc://6383
 テレビ東京,vstc://6385
-日テレ2,sop://br4.gmtv.net:80/20200
-フジテレビ2,sop://br4.gmtv.net:80/20194
+
+日本 SOP,#genre#
+日テレ,sop://br4.gmtv.net:80/20200
+フジテレビ,sop://br4.gmtv.net:80/20194
+TBS,sop://br4.gmtv.net:80/20192
+テレビ朝日,sop://br4.gmtv.net:80/20191
 テレビ東京2,sop://br4.gmtv.net:80/20193
-テレビ朝日2,sop://br4.gmtv.net:80/20191
-テレビ大阪,sop://br4.gmtv.net:80/20166
 
-🏵️日本頻道🏵️,#genre#
-日本テレビ,p8p://17271
-テレビ朝日,p8p://17272
-TBSテレビ,p8p://17273
-テレビ東京,p8p://17274
-フジテレビ,p8p://17275
-
-日本ts,#genre#
+日本 TVBUS,#genre#
 フジテレビ,tvbus://4TfgQv2wjHBqVLNYNqoGspvkXTWBP4P6LKZZDivDDbodeQQfUG
 日テレ,tvbus://37vvEaBqjnMaDyujwQ5DU2b7w3S3us3Dfsvf97pCyXzefyuder
 テレビ朝日,tvbus://36tP65iec1C2BGqqKmeFboU7MC6X3B6k35QTtKztyWwtv7njbP
@@ -25,9 +20,3 @@ TBSテレビ,p8p://17273
 TBS チャンネル,tvbus://3iRsi4u7MafxQWJy49ZjKAZwUTdUQbyLLvkRxvKbmYW7xq7zq8
 テレビ大阪,tvbus://37QZNzyxDqV8D8UZDoDYGzMsQWSFNc23Uw2GqKw5qJyiNgEtgB
 
-日本ts2,#genre#
-日本テレビ,p8p://17271
-テレビ朝日,p8p://17272
-TBSテレビ,p8p://17273
-テレビ東京,p8p://17274
-フジテレビ,p8p://17275
